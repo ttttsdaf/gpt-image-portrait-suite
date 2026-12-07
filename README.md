@@ -27,6 +27,23 @@ All images below are author-generated works bundled in this repository (see [`AS
 | ![BIO//ERROR](skills/gpt-image-portrait-director/assets/references/bio-error-editorial.webp) | ![Obsidian Storm](skills/gpt-image-portrait-director/assets/references/obsidian-storm.webp) |
 | Theme-driven mixed-media layout, foreground/background chrome helix interleaving, archival typography. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/bio-error-editorial.md)) | Ground-level wide-angle foreshortening, calm subject contrasting against high-velocity specular crystal hem. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/obsidian-storm.md)) |
 
+### Conceptual & Mixed-Media Reference Series
+
+| Borrowed Sky | Cross-Section of Time |
+| :---: | :---: |
+| ![Borrowed Sky](skills/gpt-image-portrait-director/assets/references/borrowed-sky.webp) | ![Cross-Section of Time](skills/gpt-image-portrait-director/assets/references/cross-section-of-time.webp) |
+| Monumental rectangular sky canopy, negative space, scale contrast & shallow water reflection. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/borrowed-sky.md)) | Diagonal transparent glass discs sequencing a rose lifecycle with prismatic caustics. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/cross-section-of-time.md)) |
+
+| The 13th Comic Panel | Daydream Specimen |
+| :---: | :---: |
+| ![The 13th Comic Panel](skills/gpt-image-portrait-director/assets/references/thirteenth-comic-panel.webp) | ![Daydream Specimen](skills/gpt-image-portrait-director/assets/references/daydream-specimen.webp) |
+| Torn monochrome manga panels breaking into a sunlit coastal horizon with reverse color trails. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/thirteenth-comic-panel.md)) | Top-down flat-lay blending raw paper grain, pencil ridges, impasto ocean & botanicals. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/daydream-specimen.md)) |
+
+| Beyond the Kaleidoscope | Spatial Collage — `PRISM / 01` |
+| :---: | :---: |
+| ![Beyond the Kaleidoscope](skills/gpt-image-portrait-director/assets/references/beyond-the-kaleidoscope.webp) | ![PRISM / 01](skills/gpt-image-portrait-director/assets/references/prism-01-spatial-collage.jpg) |
+| Multi-scale portrait slices across glass facets, monumental iris & sharp black occlusion. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/beyond-the-kaleidoscope.md)) | Extreme wide-angle reaching hand, iridescent star prism & fractured multi-space collage. ([Reference Card](skills/gpt-image-portrait-director/references/reference-cards/prism-01-spatial-collage.md)) |
+
 ---
 
 ## What Makes This Different From a Prompt List
@@ -34,7 +51,7 @@ All images below are author-generated works bundled in this repository (see [`AS
 - **Director-level visual judgment**: Starts from purpose, visual focal point, camera geometry, weight/contact physics, and motivated light sources rather than stacking buzzwords.
 - **Photography, pose, lighting & garment craft**: Separate domain modules for [cinematography & direction](skills/gpt-image-portrait-director/references/direction.md), [pose mechanics](skills/gpt-image-portrait-director/references/pose-design.md), [garment construction](skills/gpt-image-portrait-director/references/outfit-design.md), [facial baselines](skills/gpt-image-portrait-director/references/face-baselines.md), and [six rendering routes](skills/gpt-image-portrait-director/references/styles.md).
 - **Original anime & game character design**: Builds silhouette clarity, occupation-driven props, articulated armor/fabric joins, and multi-character differentiation ([Character Design](skills/gpt-image-portrait-director/references/game-character-design.md)).
-- **Indexed visual asset & case library**: Searchable [Visual Asset Index](skills/gpt-image-portrait-director/references/visual-reference.md) with 21 verified bundled images (19 author-generated works + 2 CC0 pose references) plus 20+ structured text-only visual analysis cards—recording prompts, actual output observations, flaws, and reuse boundaries.
+- **Indexed visual asset & case library**: Searchable [Visual Asset Index](skills/gpt-image-portrait-director/references/visual-reference.md) with 22 verified bundled images (20 author-generated works + 2 CC0 pose references) plus 20+ structured text-only visual analysis cards—recording prompts, actual output observations, flaws, and reuse boundaries.
 - **Role-based reference editing**: Explicitly assigns what each input image controls (base lock, pose, outfit, lighting, local region edit) and handles cross-host image reading fallbacks ([Reference & Editing](skills/gpt-image-portrait-director/references/reference-edit.md)).
 - **Output critique & targeted repair**: Inspects actual generated images for facial drift, joint/hand anatomy, fabric seams, lighting mismatch, and edit bleed before recommending single-variable fixes ([Quality Diagnosis](skills/gpt-image-portrait-director/references/portrait-quality.md)).
 - **Cleanly separated personal preferences**: Ships with a neutral public baseline in [`preferences.md`](skills/gpt-image-portrait-director/references/preferences.md) and a customization template in [`preferences.example.md`](skills/gpt-image-portrait-director/references/preferences.example.md).
@@ -68,7 +85,7 @@ gpt-image-portrait-suite/
     │   └── reference-cards/                 # Art-direction cards & text-only analyses
     └── assets/
         ├── cases/                           # 9 author-generated case outputs
-        ├── references/                      # 10 editorial art-direction works + 2 CC0 pose refs
+        ├── references/                      # 11 editorial art-direction works + 2 CC0 pose refs
         └── licenses/                        # Upstream MIT & CC0 license texts
 ```
 
@@ -80,7 +97,7 @@ Choose the method that matches your host:
 
 ### 1. ChatGPT Plugin (Recommended for End-to-End Image Generation)
 
-- **Upload `.zip` release package**: Download `gpt-image-portrait-suite-v1.0.0.zip` from [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) and upload it in ChatGPT Plugin Management (**Upload plugin**).
+- **Upload `.zip` release package**: Download `gpt-image-portrait-suite-v1.0.1.zip` from [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) and upload it in ChatGPT Plugin Management (**Upload plugin**).
 - **Import from GitHub Marketplace** (Team / Enterprise): Add `https://github.com/ttttsdaf/gpt-image-portrait-suite` via **Admin → Plugins → Import marketplace**.
 
 ### 2. OpenAI Codex (CLI / Desktop / IDE)
@@ -89,7 +106,7 @@ Choose the method that matches your host:
 codex plugin marketplace add ttttsdaf/gpt-image-portrait-suite
 ```
 
-Or download `gpt-image-portrait-suite-v1.0.0.tar.gz` from Releases, or copy `skills/gpt-image-portrait-director` into `.agents/skills/`.
+Or download `gpt-image-portrait-suite-v1.0.1.tar.gz` from Releases, or copy `skills/gpt-image-portrait-director` into `.agents/skills/`.
 
 ### 3. Claude Code
 

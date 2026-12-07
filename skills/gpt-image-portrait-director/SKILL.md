@@ -3,7 +3,7 @@ name: gpt-image-portrait-director
 description: "导演人物图像：生成写实肖像、时装与 Cosplay、原创二次元游戏角色和立绘，或用参考图指定姿势、换角色、换装、局部改图。也用于只写人物提示词、提取或收录人物参考、诊断成片和为具体创作找参考。已有相关任务时，接住‘继续’‘再来几张’‘只换个角色’等简短请求。普通讨论、无关图片分析、插件管理或研究工作按用户所求办理。"
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   author: "ttttsdaf"
   repository: "https://github.com/ttttsdaf/gpt-image-portrait-suite"
 ---

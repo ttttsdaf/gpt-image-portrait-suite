@@ -11,12 +11,12 @@ Being able to **load a Skill** does not automatically mean a host can **view bun
 | **Claude Code** (CLI / IDE) | Supported via `.claude-plugin/plugin.json` & `.claude-plugin/marketplace.json` or `npx skills add` | Full local file access via multimodal `Read` tool (can inspect bundled `assets/` and diagnose user-provided images). | **No native image generation**. Outputs copy-ready prompts, reference breakdowns, and critique—or pairs with an external image MCP / CLI. | Prompt art-direction, visual feature extraction, output critique, or paired with an external image generator. |
 | **Other Agent Skills Hosts** (Antigravity, Cursor, Windsurf, etc.) | Supported via standard `SKILL.md` (`agentskills.io` 6-field frontmatter) and `npx skills add` | Depends on host file/vision tools (e.g., Antigravity supports local image reading and passing image paths). | Depends on host (most coding IDEs require an external image tool/MCP; hosts with built-in image tools can generate directly). | Prompt direction, reference indexing, and diagnosis; generation when host provides an image tool. |
 
-## Verification Status (`v1.0.0`)
+## Verification Status (`v1.0.1`)
 
 - **Verified in this release**:
   - `SKILL.md` frontmatter uses only standard fields from the 6-field `agentskills.io` schema (`name`, `description`, `license`, `metadata`) with no proprietary keys that cause rejection on strict validators (such as `claude.ai` uploads).
   - All JSON manifests (`plugin.json`, `.codex-plugin/plugin.json`, `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.agents/plugins/marketplace.json`) validated for syntax, schema fields, and relative paths.
-  - All 65+ Markdown files and 21 bundled images verified for zero broken local links and zero unreferenced assets.
+  - All 65+ Markdown files and 22 bundled images verified for zero broken local links and zero unreferenced assets.
   - Release `.zip` and `.tar.gz` archives verified by clean extraction and re-validation.
 - **Not verified in local CLI environment**:
   - Live upload to the ChatGPT Web Admin Portal and live `image_gen` calls inside ChatGPT Web / Codex Cloud cannot be executed from this offline build environment. Behavior in ChatGPT / Codex relies on the verified private `v2.0.28` baseline plus Agent Plugins 1.0 manifest alignment.

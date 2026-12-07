@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.1 (2026-12-07)
+
+- Added new author-authorized editorial reference **`PRISM / 01`** (`assets/references/prism-01-spatial-collage.jpg` + structured visual analysis card `references/reference-cards/prism-01-spatial-collage.md`), bringing bundled verified visual assets to **22 images**.
+- Expanded the bilingual `README.md` / `README.zh-CN.md` gallery to showcase six additional conceptual art-direction references already bundled in the suite (*Borrowed Sky*, *Cross-Section of Time*, *The 13th Comic Panel*, *Daydream Specimen*, *Beyond the Kaleidoscope*, and *PRISM / 01*).
+
 ## v1.0.0 (2026-12-07)
 
 First public open-source release, curated and separated from the long-iterated private ChatGPT plugin **`gpt-image-portrait-suite` `v2.0.28`**.

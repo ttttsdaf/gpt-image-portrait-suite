@@ -27,6 +27,23 @@
 | ![BIO//ERROR](skills/gpt-image-portrait-director/assets/references/bio-error-editorial.webp) | ![黑曜石风暴](skills/gpt-image-portrait-director/assets/references/obsidian-storm.webp) |
 | 主题驱动混合媒介主视觉、镀铬双螺旋前后穿插与科学档案排版。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/bio-error-editorial.md)） | 贴地广角仰拍透视缩短，克制人物状态与高速裂变镜面晶体衣摆形成反差。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/obsidian-storm.md)） |
 
+### 更多创意视觉与混合媒介参考
+
+| 借来的天空 | 时间的剖面 |
+| :---: | :---: |
+| ![借来的天空](skills/gpt-image-portrait-director/assets/references/borrowed-sky.webp) | ![时间的剖面](skills/gpt-image-portrait-director/assets/references/cross-section-of-time.webp) |
+| 巨型矩形天幕、纯黑负空间、极小尺度人物与浅水倒影。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/borrowed-sky.md)） | 透明玻璃圆片对角线序列、玫瑰生命周期与指尖虹彩焦散。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/cross-section-of-time.md)） |
+
+| 第十三格漫画 | 白昼梦标本 |
+| :---: | :---: |
+| ![第十三格漫画](skills/gpt-image-portrait-director/assets/references/thirteenth-comic-panel.webp) | ![白昼梦标本](skills/gpt-image-portrait-director/assets/references/daydream-specimen.webp) |
+| 黑白日常分镜撕裂、骑行跨界冲向阳光海岸与彩色轮迹逆渗。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/thirteenth-comic-panel.md)） | 垂直俯拍手账拼贴，纸纤维、铅笔山脉与群青厚涂海水过渡。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/daydream-specimen.md)） |
+
+| 万花筒之外 | 棱镜空间 · `PRISM / 01` |
+| :---: | :---: |
+| ![万花筒之外](skills/gpt-image-portrait-director/assets/references/beyond-the-kaleidoscope.webp) | ![PRISM / 01](skills/gpt-image-portrait-director/assets/references/prism-01-spatial-collage.jpg) |
+| 多尺度肖像切片、巨幅金色虹膜、玻璃切面与纯黑锐角遮挡。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/beyond-the-kaleidoscope.md)） | 极广角伸手透视、指尖虹彩四芒棱镜与黑白棋盘/克莱因蓝异质空间拼贴。（[参考卡](skills/gpt-image-portrait-director/references/reference-cards/prism-01-spatial-collage.md)） |
+
 ---
 
 ## 与普通提示词集合的核心区别
@@ -34,7 +51,7 @@
 - **视觉导演级创作判断**：从画面用途、视觉焦点、镜头几何、重心支点与合理光源出发，而非堆砌空洞的画质形容词。
 - **摄影、姿态、光影与服装结构专题**：拆分为[摄影导演](skills/gpt-image-portrait-director/references/direction.md)、[姿势设计](skills/gpt-image-portrait-director/references/pose-design.md)、[服装结构](skills/gpt-image-portrait-director/references/outfit-design.md)、[脸部审美基线](skills/gpt-image-portrait-director/references/face-baselines.md)与[六种成片路线](skills/gpt-image-portrait-director/references/styles.md)，按需调用。
 - **原创二次元与游戏角色设计**：围绕职业与世界观建立剪影识别点、道具与动作动机、内外层衣装受力连接及多角色区分度（[角色设计](skills/gpt-image-portrait-director/references/game-character-design.md)）。
-- **结构化视觉资产索引与复用**：内置可检索的[视觉资产索引](skills/gpt-image-portrait-director/references/visual-reference.md)，包含 21 张授权明晰的随包原图（19 张作者原创生成图 + 2 张 Shisei CC0 姿势线稿）以及 20 余份独立文字视觉分析卡，明确记录原始提示词、成片偏差与复用边界。
+- **结构化视觉资产索引与复用**：内置可检索的[视觉资产索引](skills/gpt-image-portrait-director/references/visual-reference.md)，包含 22 张授权明晰的随包原图（20 张作者原创生成图 + 2 张 Shisei CC0 姿势线稿）以及 20 余份独立文字视觉分析卡，明确记录原始提示词、成片偏差与复用边界。
 - **多图职责分工与参考图编辑**：逐图明确底图锁定位、换角/换装职责、局部修改边界与跨宿主读图降级策略（[参考图与编辑](skills/gpt-image-portrait-director/references/reference-edit.md)）。
 - **基于实片的成片诊断与修正**：对照实际成片核查面部漂移、手部与关节解剖、服装接缝、光影一致性和编辑溢出，优先执行单变量定点修复（[成片诊断](skills/gpt-image-portrait-director/references/portrait-quality.md)）。
 - **公开基线与个人偏好解耦**：公开版默认采用中立通用的 [`preferences.md`](skills/gpt-image-portrait-director/references/preferences.md)，并提供 [`preferences.example.md`](skills/gpt-image-portrait-director/references/preferences.example.md) 方便沉淀个人长期审美偏好。
@@ -68,7 +85,7 @@ gpt-image-portrait-suite/
     │   └── reference-cards/                 # 原创艺术指导大片卡与独立文字视觉分析卡
     └── assets/
         ├── cases/                           # 9 张作者原创实测案例图
-        ├── references/                      # 10 张原创艺术指导大片 + 2 张 CC0 姿势线稿
+        ├── references/                      # 11 张原创艺术指导大片 + 2 张 CC0 姿势线稿
         └── licenses/                        # 上游 MIT 与 CC0 许可正文
 ```
 
@@ -80,7 +97,7 @@ gpt-image-portrait-suite/
 
 ### 1. ChatGPT 插件（推荐，支持端到端原生生图与编辑）
 
-- **上传 `.zip` 插件包**：前往 [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) 下载 `gpt-image-portrait-suite-v1.0.0.zip`，在 ChatGPT 插件管理中通过 **Upload plugin** 上传安装。
+- **上传 `.zip` 插件包**：前往 [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) 下载 `gpt-image-portrait-suite-v1.0.1.zip`，在 ChatGPT 插件管理中通过 **Upload plugin** 上传安装。
 - **从 GitHub 导入市场**（Team / Enterprise 后台）：在 **Admin → Plugins → Import marketplace** 中绑定 `https://github.com/ttttsdaf/gpt-image-portrait-suite`。
 
 ### 2. OpenAI Codex（CLI / Desktop / IDE）
@@ -89,7 +106,7 @@ gpt-image-portrait-suite/
 codex plugin marketplace add ttttsdaf/gpt-image-portrait-suite
 ```
 
-也可从 Releases 下载 `gpt-image-portrait-suite-v1.0.0.tar.gz`，或直接将 `skills/gpt-image-portrait-director` 复制到 `.agents/skills/`。
+也可从 Releases 下载 `gpt-image-portrait-suite-v1.0.1.tar.gz`，或直接将 `skills/gpt-image-portrait-director` 复制到 `.agents/skills/`。
 
 ### 3. Claude Code
 
