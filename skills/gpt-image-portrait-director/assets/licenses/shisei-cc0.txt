@@ -1,0 +1,11 @@
+CC0 1.0 Universal — Shisei Pose Reference Images
+
+Source: https://github.com/wquguru/shisei/tree/6e22358bab73c51eeae0615030635ace199169f8
+Upstream License File: https://github.com/wquguru/shisei/blob/6e22358bab73c51eeae0615030635ace199169f8/LICENSE-images
+
+Covered files in this package:
+- skills/gpt-image-portrait-director/assets/references/std_P001_front.webp
+- skills/gpt-image-portrait-director/assets/references/std_P001_diag.webp
+
+These two neutral pose-reference line drawings are released under CC0 1.0 Universal (Public Domain Dedication) by their upstream project (Shisei).
+Full CC0 1.0 text: https://creativecommons.org/publicdomain/zero/1.0/legalcode

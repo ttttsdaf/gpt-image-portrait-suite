@@ -1,0 +1,31 @@
+{
+  "name": "gpt-image-portrait-suite",
+  "version": "1.0.0",
+  "description": "人物视觉导演，擅长写实肖像、原创游戏角色、参考图编辑和成片诊断。",
+  "author": {
+    "name": "ttttsdaf"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/ttttsdaf/gpt-image-portrait-suite",
+  "repository": "https://github.com/ttttsdaf/gpt-image-portrait-suite",
+  "keywords": [
+    "gpt-image",
+    "portrait",
+    "character-design",
+    "art-direction",
+    "image-editing",
+    "agent-skills"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Creativity",
+    "defaultPrompt": "把这个成年人物设定写成可直接给 GPT Image 使用的肖像提示词，先确定主风格、动作、妆造和主光。",
+    "developerName": "ttttsdaf",
+    "displayName": "GPT Image 人物导演",
+    "longDescription": "按人物身份、动作、服装、镜头和光线设计画面。可生成写实肖像和原创角色，按图换角、换装、改局部，也可提取视觉特征和诊断成片。",
+    "shortDescription": "人物创作、参考图与编辑"
+  }
+}

@@ -1,0 +1,142 @@
+# GPT Image Portrait Director (`gpt-image-portrait-suite`)
+
+English | [简体中文](README.zh-CN.md)
+
+**A visual direction plugin and Agent Skill suite for portrait photography, original anime/game character design, reference-driven image editing, and post-generation critique.**
+
+Instead of dumping a static list of prompt templates, this suite operates like an art director: it determines camera placement, physical weight and contact points, garment construction, lighting motivation, and reference roles—loading specialized knowledge progressively only when the shot calls for it, then inspecting actual outputs to diagnose and fix drift.
+
+---
+
+## Selected Works
+
+All images below are author-generated works bundled in this repository (see [`ASSETS_LICENSE.md`](ASSETS_LICENSE.md)), illustrating the six core directions the suite handles.
+
+| Cinematic Realism — Morning Platform | Editorial Fashion — Burgundy Satin |
+| :---: | :---: |
+| ![Morning Platform](skills/gpt-image-portrait-director/assets/cases/cinema-platform.jpg) | ![Editorial Burgundy](skills/gpt-image-portrait-director/assets/cases/editorial-burgundy.jpg) |
+| Native 16:9 depth staging, blue-hour ambience balanced against a practical warm lantern. ([Case](skills/gpt-image-portrait-director/references/cases/cinema-platform.md)) | Weight-bearing hand contact on chair back, directional warm rim light, controlled satin speculars. ([Case](skills/gpt-image-portrait-director/references/cases/editorial-burgundy.md)) |
+
+| Original Game Character — Crimson Gothic Queen | Reference-Driven Character Swap — Neon Rain |
+| :---: | :---: |
+| ![Crimson Gothic Queen](skills/gpt-image-portrait-director/assets/cases/crimson-gothic-queen.webp) | ![Neon Rain Supercar Queen](skills/gpt-image-portrait-director/assets/cases/neon-rain-supercar-queen.png) |
+| Low-angle silhouette clarity, oversized prop balance, layered fabric & metallic motif repetition. ([Case](skills/gpt-image-portrait-director/references/cases/crimson-gothic-queen.md)) | Replaced subject with an original anime character while locking base pose, scissor-door framing, and wet reflections. ([Case](skills/gpt-image-portrait-director/references/cases/neon-rain-supercar-queen.md)) |
+
+| Editorial Art Direction — `BIO//ERROR` | Extreme Perspective — Obsidian Storm |
+| :---: | :---: |
+| ![BIO//ERROR](skills/gpt-image-portrait-director/assets/references/bio-error-editorial.webp) | ![Obsidian Storm](skills/gpt-image-portrait-director/assets/references/obsidian-storm.webp) |
+| Theme-driven mixed-media layout, foreground/background chrome helix interleaving, archival typography. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/bio-error-editorial.md)) | Ground-level wide-angle foreshortening, calm subject contrasting against high-velocity specular crystal hem. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/obsidian-storm.md)) |
+
+---
+
+## What Makes This Different From a Prompt List
+
+- **Director-level visual judgment**: Starts from purpose, visual focal point, camera geometry, weight/contact physics, and motivated light sources rather than stacking buzzwords.
+- **Photography, pose, lighting & garment craft**: Separate domain modules for [cinematography & direction](skills/gpt-image-portrait-director/references/direction.md), [pose mechanics](skills/gpt-image-portrait-director/references/pose-design.md), [garment construction](skills/gpt-image-portrait-director/references/outfit-design.md), [facial baselines](skills/gpt-image-portrait-director/references/face-baselines.md), and [six rendering routes](skills/gpt-image-portrait-director/references/styles.md).
+- **Original anime & game character design**: Builds silhouette clarity, occupation-driven props, articulated armor/fabric joins, and multi-character differentiation ([Character Design](skills/gpt-image-portrait-director/references/game-character-design.md)).
+- **Indexed visual asset & case library**: Searchable [Visual Asset Index](skills/gpt-image-portrait-director/references/visual-reference.md) with 21 verified bundled images (19 author-generated works + 2 CC0 pose references) plus 20+ structured text-only visual analysis cards—recording prompts, actual output observations, flaws, and reuse boundaries.
+- **Role-based reference editing**: Explicitly assigns what each input image controls (base lock, pose, outfit, lighting, local region edit) and handles cross-host image reading fallbacks ([Reference & Editing](skills/gpt-image-portrait-director/references/reference-edit.md)).
+- **Output critique & targeted repair**: Inspects actual generated images for facial drift, joint/hand anatomy, fabric seams, lighting mismatch, and edit bleed before recommending single-variable fixes ([Quality Diagnosis](skills/gpt-image-portrait-director/references/portrait-quality.md)).
+- **Cleanly separated personal preferences**: Ships with a neutral public baseline in [`preferences.md`](skills/gpt-image-portrait-director/references/preferences.md) and a customization template in [`preferences.example.md`](skills/gpt-image-portrait-director/references/preferences.example.md).
+
+---
+
+## Progressive Knowledge Architecture
+
+Only `SKILL.md` is loaded up front; specialized modules and individual cases are read on demand for the current task:
+
+```text
+gpt-image-portrait-suite/
+├── plugin.json                              # Agent Plugins 1.0 manifest (ChatGPT / Codex)
+├── .codex-plugin/plugin.json                # Codex compatibility manifest
+├── .claude-plugin/{plugin,marketplace}.json # Claude Code plugin & marketplace manifests
+├── .agents/plugins/marketplace.json         # Agent Plugins marketplace manifest
+└── skills/gpt-image-portrait-director/
+    ├── SKILL.md                             # Core directing rules & progressive routing
+    ├── references/
+    │   ├── direction.md                     # Photography, camera, lighting & composition
+    │   ├── game-character-design.md         # Original anime/game character craft
+    │   ├── reference-edit.md                # Multi-image roles, swap, outfit & local edits
+    │   ├── portrait-quality.md              # Post-generation diagnosis & drift repair
+    │   ├── styles.md                        # Six rendering routes
+    │   ├── pose-design.md / outfit-design.md / face-baselines.md / bold-direction.md
+    │   ├── preferences.md                   # Neutral default (edit for personal taste)
+    │   ├── preferences.example.md           # Personalization examples
+    │   ├── visual-reference.md              # Master searchable asset & case index
+    │   ├── sources.md                       # Upstream attributions & study links
+    │   ├── cases/                           # Verified generation & edit case logs
+    │   └── reference-cards/                 # Art-direction cards & text-only analyses
+    └── assets/
+        ├── cases/                           # 9 author-generated case outputs
+        ├── references/                      # 10 editorial art-direction works + 2 CC0 pose refs
+        └── licenses/                        # Upstream MIT & CC0 license texts
+```
+
+---
+
+## Installation
+
+Choose the method that matches your host:
+
+### 1. ChatGPT Plugin (Recommended for End-to-End Image Generation)
+
+- **Upload `.zip` release package**: Download `gpt-image-portrait-suite-v1.0.0.zip` from [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) and upload it in ChatGPT Plugin Management (**Upload plugin**).
+- **Import from GitHub Marketplace** (Team / Enterprise): Add `https://github.com/ttttsdaf/gpt-image-portrait-suite` via **Admin → Plugins → Import marketplace**.
+
+### 2. OpenAI Codex (CLI / Desktop / IDE)
+
+```bash
+codex plugin marketplace add ttttsdaf/gpt-image-portrait-suite
+```
+
+Or download `gpt-image-portrait-suite-v1.0.0.tar.gz` from Releases, or copy `skills/gpt-image-portrait-director` into `.agents/skills/`.
+
+### 3. Claude Code
+
+```text
+/plugin marketplace add ttttsdaf/gpt-image-portrait-suite
+/plugin install gpt-image-portrait-suite@gpt-image-portrait-suite
+```
+
+### 4. Universal Agent Skills CLI (Codex, Claude Code, Cursor, Antigravity, etc.)
+
+```bash
+npx skills add ttttsdaf/gpt-image-portrait-suite --skill gpt-image-portrait-director
+```
+
+---
+
+## Usage Examples
+
+- **Photorealistic portrait**: *"Direct a 16:9 cinematic portrait of a woman waiting at a rainy morning train platform with a brass lantern, blue-hour skylight and warm practical fill. Generate it directly."*
+- **Original game character**: *"Design an original adult fantasy character — a deep-sea cartographer with silhouette-defining gear, layered matte and translucent fabrics, and an active pose. Give me the art direction and generate a 3:4 illustration."*
+- **Reference-driven character swap**: *"Use the attached image as the base lock for pose, camera angle, and rain-soaked car lighting, and replace the character with an original silver-haired cybernetic courier."*
+- **Local edit with drift control**: *"Keep everything in Image 1 unchanged except replacing the silver circular lapel pin with an enamel cobalt triangle of the same size following the lapel fold."*
+- **Post-generation diagnosis**: *"Diagnose the attached portrait for hand anatomy, lighting consistency, and outfit seam issues, then write a targeted single-variable fix prompt."*
+
+---
+
+## Host Compatibility Boundary
+
+Being able to load `SKILL.md` does **not** mean every host can read bundled images or generate images natively:
+
+| Capability | ChatGPT Plugin | Codex | Claude Code | Other Agent Skills Hosts |
+|---|:---:|:---:|:---:|:---:|
+| Skill loading & progressive references | Yes | Yes | Yes | Yes |
+| Local access to bundled `assets/` | Work / Hosted Shell (attach manually in Web Chat) | Yes (`view_image` / `-i`) | Yes (multimodal `Read`) | Depends on host |
+| Native GPT Image generation & editing | Yes | Yes (`image_gen`) | No (prompts, breakdown & critique; pair with external MCP/CLI) | Depends on host |
+
+See [`COMPATIBILITY.md`](COMPATIBILITY.md) for the full compatibility matrix and verification status.
+
+---
+
+## Personalization
+
+To tailor default framing, lighting mood, preferred reference cases, or recurring avoid-lists without touching core instructions, edit [`skills/gpt-image-portrait-director/references/preferences.md`](skills/gpt-image-portrait-director/references/preferences.md) using [`preferences.example.md`](skills/gpt-image-portrait-director/references/preferences.example.md) as a guide.
+
+---
+
+## License & Asset Governance
+
+- **Skill, documentation & scripts**: [MIT License](LICENSE) (`Copyright (c) 2026 ttttsdaf`).
+- **Visual assets & upstream attributions**: Documented item-by-item in [`ASSETS_LICENSE.md`](ASSETS_LICENSE.md). Unverified third-party images from the private development baseline (`v2.0.28`) were removed before publication and retained only as independent text-only visual analysis cards.

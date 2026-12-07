@@ -1,0 +1,19 @@
+{
+  "name": "gpt-image-portrait-suite",
+  "owner": {
+    "name": "ttttsdaf"
+  },
+  "metadata": {
+    "description": "GPT Image Portrait Director plugin and visual direction skill suite.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "gpt-image-portrait-suite",
+      "source": "./",
+      "description": "Portrait visual director for GPT Image: photorealistic portraits, original game characters, reference-driven editing, and output critique.",
+      "version": "1.0.0",
+      "category": "Creativity"
+    }
+  ]
+}

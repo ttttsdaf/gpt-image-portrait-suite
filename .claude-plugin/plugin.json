@@ -1,0 +1,20 @@
+{
+  "name": "gpt-image-portrait-suite",
+  "version": "1.0.0",
+  "description": "Portrait visual director for GPT Image: photorealistic portraits, original game characters, reference-driven editing, and output critique.",
+  "author": {
+    "name": "ttttsdaf"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/ttttsdaf/gpt-image-portrait-suite",
+  "repository": "https://github.com/ttttsdaf/gpt-image-portrait-suite",
+  "keywords": [
+    "gpt-image",
+    "portrait",
+    "character-design",
+    "art-direction",
+    "image-editing",
+    "agent-skills"
+  ],
+  "skills": "./skills"
+}
