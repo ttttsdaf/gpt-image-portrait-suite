@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.2 (2026-12-07)
+
+- Added the complete original prompt to `references/reference-cards/prism-01-spatial-collage.md` (`PRISM / 01`) and updated index/README badges accordingly.
+
 ## v1.0.1 (2026-12-07)
 
 - Added new author-authorized editorial reference **`PRISM / 01`** (`assets/references/prism-01-spatial-collage.jpg` + structured visual analysis card `references/reference-cards/prism-01-spatial-collage.md`), bringing bundled verified visual assets to **22 images**.

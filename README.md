@@ -42,7 +42,7 @@ All images below are author-generated works bundled in this repository (see [`AS
 | Beyond the Kaleidoscope | Spatial Collage — `PRISM / 01` |
 | :---: | :---: |
 | ![Beyond the Kaleidoscope](skills/gpt-image-portrait-director/assets/references/beyond-the-kaleidoscope.webp) | ![PRISM / 01](skills/gpt-image-portrait-director/assets/references/prism-01-spatial-collage.jpg) |
-| Multi-scale portrait slices across glass facets, monumental iris & sharp black occlusion. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/beyond-the-kaleidoscope.md)) | Extreme wide-angle reaching hand, iridescent star prism & fractured multi-space collage. ([Reference Card](skills/gpt-image-portrait-director/references/reference-cards/prism-01-spatial-collage.md)) |
+| Multi-scale portrait slices across glass facets, monumental iris & sharp black occlusion. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/beyond-the-kaleidoscope.md)) | Extreme wide-angle reaching hand, iridescent star prism & fractured multi-space collage. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/prism-01-spatial-collage.md)) |
 
 ---
 
@@ -97,7 +97,7 @@ Choose the method that matches your host:
 
 ### 1. ChatGPT Plugin (Recommended for End-to-End Image Generation)
 
-- **Upload `.zip` release package**: Download `gpt-image-portrait-suite-v1.0.1.zip` from [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) and upload it in ChatGPT Plugin Management (**Upload plugin**).
+- **Upload `.zip` release package**: Download `gpt-image-portrait-suite-v1.0.2.zip` from [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) and upload it in ChatGPT Plugin Management (**Upload plugin**).
 - **Import from GitHub Marketplace** (Team / Enterprise): Add `https://github.com/ttttsdaf/gpt-image-portrait-suite` via **Admin → Plugins → Import marketplace**.
 
 ### 2. OpenAI Codex (CLI / Desktop / IDE)
@@ -106,7 +106,7 @@ Choose the method that matches your host:
 codex plugin marketplace add ttttsdaf/gpt-image-portrait-suite
 ```
 
-Or download `gpt-image-portrait-suite-v1.0.1.tar.gz` from Releases, or copy `skills/gpt-image-portrait-director` into `.agents/skills/`.
+Or download `gpt-image-portrait-suite-v1.0.2.tar.gz` from Releases, or copy `skills/gpt-image-portrait-director` into `.agents/skills/`.
 
 ### 3. Claude Code
 

@@ -25,7 +25,7 @@
 | [星期日的影子剧院 · sunday-shadow-theatre](reference-cards/sunday-shadow-theatre.md) | 随包原图（自有生成，含完整提示词） | 暖阳旧公寓、浇花、墙面剪影双重叙事、日常物件轮廓与巨龙城堡呼应、窗格长影、延迟发现 |
 | [第十三格漫画 · thirteenth-comic-panel](reference-cards/thirteenth-comic-panel.md) | 随包原图（自有生成，含完整提示词） | 黑白日常分镜、钟表与雨街、纸面撕裂、自行车跨界、前轮彩色后轮墨绘、彩色轮迹逆向渗回、开阔阳光海岸 |
 | [万花筒之外 · beyond-the-kaleidoscope](reference-cards/beyond-the-kaleidoscope.md) | 随包原图（自有生成，含完整提示词） | 多尺度肖像、巨幅金色虹膜、仰起的侧脸与手部局部、右侧全身、纯黑锐角遮挡、玻璃切面斜向排版、局部光谱色 |
-| [棱镜空间 · PRISM / 01](reference-cards/prism-01-spatial-collage.md) | 随包原图（作者授权公开） | 16:9 横幅、极广角伸手透视、指尖虹彩四芒棱镜晶体、荧光黄绿准星刻度、银发红挑染、黑机能外套、黑白棋盘格与克莱因蓝拱廊异质空间拼贴 |
+| [棱镜空间 · PRISM / 01](reference-cards/prism-01-spatial-collage.md) | 随包原图（自有生成，含完整提示词） | 16:9 横幅、极广角伸手透视、指尖虹彩四芒棱镜晶体、荧光黄绿准星刻度、银发红挑染、黑机能外套、黑白棋盘格与克莱因蓝拱廊异质空间拼贴 |
 | [std-P001](sources.md#可随包使用的姿势参考) | 随包原图（Shisei CC0，正面及斜视图 2 张） | 人台线稿，地面坐姿，手支撑，屈膝交叠，双视角比较 |
 
 ## 二、独立文字视觉分析卡与实测文字记录（不含第三方原图）

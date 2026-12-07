@@ -42,7 +42,7 @@
 | 万花筒之外 | 棱镜空间 · `PRISM / 01` |
 | :---: | :---: |
 | ![万花筒之外](skills/gpt-image-portrait-director/assets/references/beyond-the-kaleidoscope.webp) | ![PRISM / 01](skills/gpt-image-portrait-director/assets/references/prism-01-spatial-collage.jpg) |
-| 多尺度肖像切片、巨幅金色虹膜、玻璃切面与纯黑锐角遮挡。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/beyond-the-kaleidoscope.md)） | 极广角伸手透视、指尖虹彩四芒棱镜与黑白棋盘/克莱因蓝异质空间拼贴。（[参考卡](skills/gpt-image-portrait-director/references/reference-cards/prism-01-spatial-collage.md)） |
+| 多尺度肖像切片、巨幅金色虹膜、玻璃切面与纯黑锐角遮挡。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/beyond-the-kaleidoscope.md)） | 极广角伸手透视、指尖虹彩四芒棱镜与黑白棋盘/克莱因蓝异质空间拼贴。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/prism-01-spatial-collage.md)） |
 
 ---
 
@@ -97,7 +97,7 @@ gpt-image-portrait-suite/
 
 ### 1. ChatGPT 插件（推荐，支持端到端原生生图与编辑）
 
-- **上传 `.zip` 插件包**：前往 [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) 下载 `gpt-image-portrait-suite-v1.0.1.zip`，在 ChatGPT 插件管理中通过 **Upload plugin** 上传安装。
+- **上传 `.zip` 插件包**：前往 [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) 下载 `gpt-image-portrait-suite-v1.0.2.zip`，在 ChatGPT 插件管理中通过 **Upload plugin** 上传安装。
 - **从 GitHub 导入市场**（Team / Enterprise 后台）：在 **Admin → Plugins → Import marketplace** 中绑定 `https://github.com/ttttsdaf/gpt-image-portrait-suite`。
 
 ### 2. OpenAI Codex（CLI / Desktop / IDE）
@@ -106,7 +106,7 @@ gpt-image-portrait-suite/
 codex plugin marketplace add ttttsdaf/gpt-image-portrait-suite
 ```
 
-也可从 Releases 下载 `gpt-image-portrait-suite-v1.0.1.tar.gz`，或直接将 `skills/gpt-image-portrait-director` 复制到 `.agents/skills/`。
+也可从 Releases 下载 `gpt-image-portrait-suite-v1.0.2.tar.gz`，或直接将 `skills/gpt-image-portrait-director` 复制到 `.agents/skills/`。
 
 ### 3. Claude Code
 
