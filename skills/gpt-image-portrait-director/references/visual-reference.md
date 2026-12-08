@@ -2,7 +2,7 @@
 
 按本轮所缺的特征搜索组合，例如「写实 + 手撑 + 灰棚」「羽翼 + 低机位」「宽幅 + 角色替换」或「束腰 + 裙片连接」。先选与本轮参考职责匹配的记录，匹配相近时优先带随包原图且已验收的成片。详情里的图像链接指向随包文件，原始提示词或编辑指令按记录保存。标注「仅文字视觉卡」的条目因来源或再分发授权未确认而未随公开包分发原图，保留其结构化视觉关系拆解供构思、写词和复用边界参考。服装、身材、姿势、机位、表情、光线和材质可以来自不同条目。有明确身份连续性时才沿用角色锚点。
 
-## 一、随包原图资产（自有生成 / CC0，共 22 张）
+## 一、随包原图资产（自有生成 / CC0，共 30 张）
 
 | ID 与记录 | 图像状态 | 可检索的画面特征 |
 |---|---|---|
@@ -26,6 +26,12 @@
 | [第十三格漫画 · thirteenth-comic-panel](reference-cards/thirteenth-comic-panel.md) | 随包原图（自有生成，含完整提示词） | 黑白日常分镜、钟表与雨街、纸面撕裂、自行车跨界、前轮彩色后轮墨绘、彩色轮迹逆向渗回、开阔阳光海岸 |
 | [万花筒之外 · beyond-the-kaleidoscope](reference-cards/beyond-the-kaleidoscope.md) | 随包原图（自有生成，含完整提示词） | 多尺度肖像、巨幅金色虹膜、仰起的侧脸与手部局部、右侧全身、纯黑锐角遮挡、玻璃切面斜向排版、局部光谱色 |
 | [棱镜空间 · PRISM / 01](reference-cards/prism-01-spatial-collage.md) | 随包原图（自有生成，含完整提示词） | 16:9 横幅、极广角伸手透视、指尖虹彩四芒棱镜晶体、荧光黄绿准星刻度、银发红挑染、黑机能外套、黑白棋盘格与克莱因蓝拱廊异质空间拼贴 |
+| [云从她的肩头经过 · clouds-over-her-shoulder](reference-cards/clouds-over-her-shoulder.md) | 随包原图（自有生成，含完整提示词） | 16:9 海岸草坡、左侧全身站姿扶草帽、右上巨型积云、蓝天留白、厚涂云朵淡紫阴影、帽带发丝裙摆同向、远处海岸线 |
+| [盛夏的风穿过旧车站 · summer-wind-old-station](reference-cards/summer-wind-old-station.md) | 随包原图（自有生成，含完整提示词） | 16:9 旧车站木窗长椅、人物侧坐翻书回望、树叶斑驳光跨人物与木地板、右侧铁轨纵深、暖金橄榄绿与灰蓝、分材质笔触 |
+| [春天从雪山脚下醒来 · spring-at-the-foot-of-snow-mountains](reference-cards/spring-at-the-foot-of-snow-mountains.md) | 随包原图（自有生成，含完整提示词） | 16:9 雪山花甸、右侧捧花回眸、淡紫贯穿山影裙摆与野花、蜿蜒冰川溪流、山体硬边与柔雾、选择性刮刀厚涂 |
+| [氛围厚涂 · 三张实作（白色画室 / 蓝色海风 / 雨夜电车）](reference-cards/painterly-atmosphere-three-studies.md) | 随包原图（自有生成，含完整提示词，3 张） | 高明度白色画室牵白纱与同向风势；群青海风与防波堤朱红外套；低照度雨夜末班电车空车厢纵深与窗外灯斑 |
+| [月光在花间沉睡 · moonlight-sleeps-among-flowers](reference-cards/moonlight-sleeps-among-flowers.md) | 随包原图（自有生成，含原提示词与多手修订） | 16:9 近距离斜俯视侧卧、白花遮挡、银蓝淡紫刮刀厚涂、发丝与花瓣相融、含局部手部修正提示 |
+| [翡翠色的梦境正在生长 · jade-lotus-courtyard](reference-cards/jade-lotus-courtyard.md) | 随包原图（自有生成，含完整提示词与问题记录） | 16:9 高明度翡翠绿与珍珠白、右侧石阶坐姿触白花、叠层荷叶与水面倒影、刮刀厚涂、附指尖与笔触密度复盘 |
 | [std-P001](sources.md#可随包使用的姿势参考) | 随包原图（Shisei CC0，正面及斜视图 2 张） | 人台线稿，地面坐姿，手支撑，屈膝交叠，双视角比较 |
 
 ## 二、独立文字视觉分析卡与实测文字记录（不含第三方原图）
@@ -52,6 +58,10 @@
 | [刀锋舞者 · 超宽幅角色海报](reference-cards/irelia-blade-dancer-editorial.md) | 仅文字视觉卡 | 约 2.35:1 超宽幅、左侧弧形亮面与细衬线标题、右侧近景回眸、斜向前景刀刃、暗红飘带、侧逆光 |
 | [星仪镜境 · Astral Speculum](reference-cards/astral-speculum.md) | 仅文字视觉卡 | 横幅贴水低机位、横伏侧脸、人物倒影、指尖触水与暖光涟漪、黄铜天体仪、玻璃环和晶体水莲 |
 | [日蚀圣堂 · Eclipse Editorial](reference-cards/eclipse-editorial.md) | 仅文字视觉卡 | 竖幅极偏心裁切、右侧单眼特写、玫瑰窗与古典柱饰、钴蓝竖带、半色调网点、橙边日蚀、环形刻度 |
+| [虹彩棱镜组图 · prism-space-quartet](reference-cards/prism-space-quartet.md) | 仅文字视觉卡（4 组构图拆解） | 未来时尚封面分工、黑白折片锐利先锋、水线异质空间拼贴与共享折面构图拆解 |
+| [氛围厚涂四图 · painterly-atmosphere-quartet](reference-cards/painterly-atmosphere-quartet.md) | 仅文字视觉卡（4 组厚涂构图拆解） | 金色向日葵逆光、窗前樱花背影、雾湖孤影与暗绿回眸的大色块与局部细节聚焦分析 |
+| [日系幻想插画 · 八种主题化人物画面](reference-cards/anime-fantasy-eight-themes.md) | 仅文字视觉卡（8 组主题拆解） | 灰白天光、虹彩晶体、猩红仪式、荧光蝶瓶、深蓝星尘、靛蓝紫藤、彩窗圣堂与金色花羽的同源主题语法 |
+| [平涂与赛璐珞 · 上色和构成](flat-color.md) | 原创文字指南与提示词 | 纯平涂、硬边分色、限色与图形化构成、遮挡建立纵深、通用平涂提示词与《失序的色彩裁缝》 |
 | [戏台侧幕](cases/guofeng-theatre.md) · [月面观测员](cases/cosplay-observatory.md) · [雨后窗边](cases/realism-window.md) · [舞台机械师](cases/anime-stage-machinist.md) · [夜窗灰紫裙](cases/apartment-night-glamour.md) · [局部换翻领](cases/black-tights-lapel-edit.md) | 项目试跑文字记录 | 国风戏装、Cosplay 道具结构、自然窗光超写实、二次元舞台机械、夜景写真与局部改色实测记录 |
 | [便利店造型](face-baselines.md#简洁面容路线咖啡馆参考案例) | 历史文字观察 | 五官细节、露齿笑与碎发的可核对假设 |
 | [G1–G10 外部摄影及社区图](reference-cards/glamour.md) · [C1–C4 外部服装与角色图](reference-cards/character.md) · [外部成片与原始输入](cases/external.md) | 外部链接来源，逐件核查权限 | 肤色与妆造、时尚动作、服装结构、多图换装与局部编辑外部原件入口 |

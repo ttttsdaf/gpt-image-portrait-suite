@@ -44,6 +44,23 @@ All images below are author-generated works bundled in this repository (see [`AS
 | ![Beyond the Kaleidoscope](skills/gpt-image-portrait-director/assets/references/beyond-the-kaleidoscope.webp) | ![PRISM / 01](skills/gpt-image-portrait-director/assets/references/prism-01-spatial-collage.jpg) |
 | Multi-scale portrait slices across glass facets, monumental iris & sharp black occlusion. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/beyond-the-kaleidoscope.md)) | Extreme wide-angle reaching hand, iridescent star prism & fractured multi-space collage. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/prism-01-spatial-collage.md)) |
 
+### Painterly Atmosphere & Poetic Illustration Series
+
+| Clouds Over Her Shoulder | White Studio — Spring Breeze |
+| :---: | :---: |
+| ![Clouds Over Her Shoulder](skills/gpt-image-portrait-director/assets/references/clouds-over-her-shoulder.webp) | ![White Studio](skills/gpt-image-portrait-director/assets/references/painterly-atmosphere-three-studies-spring-studio.webp) |
+| Expansive 16:9 coastal meadow, sculptural impasto cumulus, wind-swept silhouette & open sky negative space. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/clouds-over-her-shoulder.md)) | High-key ivory-and-celadon palette, sheer curtains catching spring wind, gouache brushwork & soft directional flow. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/painterly-atmosphere-three-studies.md#白色画室)) |
+
+| Summer Wind Through the Old Station | Spring at the Foot of Snow Mountains |
+| :---: | :---: |
+| ![Old Station](skills/gpt-image-portrait-director/assets/references/summer-wind-old-station.webp) | ![Snow Mountains](skills/gpt-image-portrait-director/assets/references/spring-at-the-foot-of-snow-mountains.webp) |
+| Unified dappled canopy shadow across figure, wooden bench & sunlit tracks receding to distant ridges. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/summer-wind-old-station.md)) | Lavender echoes linking snow peaks, meadow flowers & skirt folds alongside a winding glacier stream. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/spring-at-the-foot-of-snow-mountains.md)) |
+
+| Dusk Sea Breeze | Rainy Night — Last Tram |
+| :---: | :---: |
+| ![Dusk Sea Breeze](skills/gpt-image-portrait-director/assets/references/painterly-atmosphere-three-studies-blue-sea.webp) | ![Rainy Night Last Tram](skills/gpt-image-portrait-director/assets/references/painterly-atmosphere-three-studies-last-tram.webp) |
+| Deep ultramarine sea planes sliced by a vermilion jacket and ribbon against a narrow dusk horizon. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/painterly-atmosphere-three-studies.md#蓝色海风)) | Low-key teal-and-charcoal interior depth, rain-streaked bokeh windows & quiet late-night intimacy. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/painterly-atmosphere-three-studies.md#雨夜电车)) |
+
 ---
 
 ## What Makes This Different From a Prompt List
@@ -51,7 +68,7 @@ All images below are author-generated works bundled in this repository (see [`AS
 - **Director-level visual judgment**: Starts from purpose, visual focal point, camera geometry, weight/contact physics, and motivated light sources rather than stacking buzzwords.
 - **Photography, pose, lighting & garment craft**: Separate domain modules for [cinematography & direction](skills/gpt-image-portrait-director/references/direction.md), [pose mechanics](skills/gpt-image-portrait-director/references/pose-design.md), [garment construction](skills/gpt-image-portrait-director/references/outfit-design.md), [facial baselines](skills/gpt-image-portrait-director/references/face-baselines.md), and [six rendering routes](skills/gpt-image-portrait-director/references/styles.md).
 - **Original anime & game character design**: Builds silhouette clarity, occupation-driven props, articulated armor/fabric joins, and multi-character differentiation ([Character Design](skills/gpt-image-portrait-director/references/game-character-design.md)).
-- **Indexed visual asset & case library**: Searchable [Visual Asset Index](skills/gpt-image-portrait-director/references/visual-reference.md) with 22 verified bundled images (20 author-generated works + 2 CC0 pose references) plus 20+ structured text-only visual analysis cards—recording prompts, actual output observations, flaws, and reuse boundaries.
+- **Indexed visual asset & case library**: Searchable [Visual Asset Index](skills/gpt-image-portrait-director/references/visual-reference.md) with 30 verified bundled images (28 author-generated works + 2 CC0 pose references) plus 25+ structured text-only visual analysis cards—recording prompts, actual output observations, flaws, and reuse boundaries.
 - **Role-based reference editing**: Explicitly assigns what each input image controls (base lock, pose, outfit, lighting, local region edit) and handles cross-host image reading fallbacks ([Reference & Editing](skills/gpt-image-portrait-director/references/reference-edit.md)).
 - **Output critique & targeted repair**: Inspects actual generated images for facial drift, joint/hand anatomy, fabric seams, lighting mismatch, and edit bleed before recommending single-variable fixes ([Quality Diagnosis](skills/gpt-image-portrait-director/references/portrait-quality.md)).
 - **Cleanly separated personal preferences**: Ships with a neutral public baseline in [`preferences.md`](skills/gpt-image-portrait-director/references/preferences.md) and a customization template in [`preferences.example.md`](skills/gpt-image-portrait-director/references/preferences.example.md).
@@ -75,7 +92,7 @@ gpt-image-portrait-suite/
     │   ├── game-character-design.md         # Original anime/game character craft
     │   ├── reference-edit.md                # Multi-image roles, swap, outfit & local edits
     │   ├── portrait-quality.md              # Post-generation diagnosis & drift repair
-    │   ├── styles.md                        # Six rendering routes
+    │   ├── styles.md / flat-color.md        # Six rendering routes + flat/cel coloring guide
     │   ├── pose-design.md / outfit-design.md / face-baselines.md / bold-direction.md
     │   ├── preferences.md                   # Neutral default (edit for personal taste)
     │   ├── preferences.example.md           # Personalization examples
@@ -85,7 +102,7 @@ gpt-image-portrait-suite/
     │   └── reference-cards/                 # Art-direction cards & text-only analyses
     └── assets/
         ├── cases/                           # 9 author-generated case outputs
-        ├── references/                      # 11 editorial art-direction works + 2 CC0 pose refs
+        ├── references/                      # 19 editorial & painterly works + 2 CC0 pose refs
         └── licenses/                        # Upstream MIT & CC0 license texts
 ```
 
@@ -97,7 +114,7 @@ Choose the method that matches your host:
 
 ### 1. ChatGPT Plugin (Recommended for End-to-End Image Generation)
 
-- **Upload `.zip` release package**: Download `gpt-image-portrait-suite-v1.0.2.zip` from [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) and upload it in ChatGPT Plugin Management (**Upload plugin**).
+- **Upload `.zip` release package**: Download `gpt-image-portrait-suite-v1.1.0.zip` from [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) and upload it in ChatGPT Plugin Management (**Upload plugin**).
 - **Import from GitHub Marketplace** (Team / Enterprise): Add `https://github.com/ttttsdaf/gpt-image-portrait-suite` via **Admin → Plugins → Import marketplace**.
 
 ### 2. OpenAI Codex (CLI / Desktop / IDE)
@@ -106,7 +123,7 @@ Choose the method that matches your host:
 codex plugin marketplace add ttttsdaf/gpt-image-portrait-suite
 ```
 
-Or download `gpt-image-portrait-suite-v1.0.2.tar.gz` from Releases, or copy `skills/gpt-image-portrait-director` into `.agents/skills/`.
+Or download `gpt-image-portrait-suite-v1.1.0.tar.gz` from Releases, or copy `skills/gpt-image-portrait-director` into `.agents/skills/`.
 
 ### 3. Claude Code
 
@@ -156,4 +173,4 @@ To tailor default framing, lighting mood, preferred reference cases, or recurrin
 ## License & Asset Governance
 
 - **Skill, documentation & scripts**: [MIT License](LICENSE) (`Copyright (c) 2026 ttttsdaf`).
-- **Visual assets & upstream attributions**: Documented item-by-item in [`ASSETS_LICENSE.md`](ASSETS_LICENSE.md). Unverified third-party images from the private development baseline (`v2.0.28`) were removed before publication and retained only as independent text-only visual analysis cards.
+- **Visual assets & upstream attributions**: Documented item-by-item in [`ASSETS_LICENSE.md`](ASSETS_LICENSE.md). Unverified third-party images from the private development baseline (`v2.0.28`–`v2.0.39`) were excluded before publication and retained only as independent text-only visual analysis cards.

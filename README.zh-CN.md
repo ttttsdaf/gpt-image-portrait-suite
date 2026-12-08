@@ -44,6 +44,23 @@
 | ![万花筒之外](skills/gpt-image-portrait-director/assets/references/beyond-the-kaleidoscope.webp) | ![PRISM / 01](skills/gpt-image-portrait-director/assets/references/prism-01-spatial-collage.jpg) |
 | 多尺度肖像切片、巨幅金色虹膜、玻璃切面与纯黑锐角遮挡。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/beyond-the-kaleidoscope.md)） | 极广角伸手透视、指尖虹彩四芒棱镜与黑白棋盘/克莱因蓝异质空间拼贴。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/prism-01-spatial-collage.md)） |
 
+### 氛围厚涂与诗意电影插画系列
+
+| 云从她的肩头经过 | 白色画室 · 风把春天吹进房间 |
+| :---: | :---: |
+| ![云从她的肩头经过](skills/gpt-image-portrait-director/assets/references/clouds-over-her-shoulder.webp) | ![风把春天吹进房间](skills/gpt-image-portrait-director/assets/references/painterly-atmosphere-three-studies-spring-studio.webp) |
+| 16:9 海岸草坡与巨型积云、蓝天大留白、刮刀厚涂云影与随风扬起的夏日剪影。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/clouds-over-her-shoulder.md)） | 高明度象牙白与灰青色温差、牵起白纱的同向风势、水粉干刷与窗外花枝。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/painterly-atmosphere-three-studies.md#白色画室)） |
+
+| 盛夏的风穿过旧车站 | 春天从雪山脚下醒来 |
+| :---: | :---: |
+| ![盛夏的风穿过旧车站](skills/gpt-image-portrait-director/assets/references/summer-wind-old-station.webp) | ![春天从雪山脚下醒来](skills/gpt-image-portrait-director/assets/references/spring-at-the-foot-of-snow-mountains.webp) |
+| 同一片树影穿过人物、长椅与木地板，窗框与铁轨斜线把视线引向明亮远山。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/summer-wind-old-station.md)） | 淡紫呼应雪山阴影、长裙与野花，冰川溪流蜿蜒贯通前景花丛与远景雪峰。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/spring-at-the-foot-of-snow-mountains.md)） |
+
+| 蓝色海风 · 黄昏防波堤 | 雨夜电车 · 最后一班电车 |
+| :---: | :---: |
+| ![蓝色海风](skills/gpt-image-portrait-director/assets/references/painterly-atmosphere-three-studies-blue-sea.webp) | ![雨夜电车](skills/gpt-image-portrait-director/assets/references/painterly-atmosphere-three-studies-last-tram.webp) |
+| 大面积群青厚涂海面与朱红外套飘带横切，配合极窄暮霞留出情绪张力。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/painterly-atmosphere-three-studies.md#蓝色海风)） | 低照度墨绿与炭灰空车厢纵深、雨窗散景灯斑与边缘消融的静谧氛围。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/painterly-atmosphere-three-studies.md#雨夜电车)） |
+
 ---
 
 ## 与普通提示词集合的核心区别
@@ -51,7 +68,7 @@
 - **视觉导演级创作判断**：从画面用途、视觉焦点、镜头几何、重心支点与合理光源出发，而非堆砌空洞的画质形容词。
 - **摄影、姿态、光影与服装结构专题**：拆分为[摄影导演](skills/gpt-image-portrait-director/references/direction.md)、[姿势设计](skills/gpt-image-portrait-director/references/pose-design.md)、[服装结构](skills/gpt-image-portrait-director/references/outfit-design.md)、[脸部审美基线](skills/gpt-image-portrait-director/references/face-baselines.md)与[六种成片路线](skills/gpt-image-portrait-director/references/styles.md)，按需调用。
 - **原创二次元与游戏角色设计**：围绕职业与世界观建立剪影识别点、道具与动作动机、内外层衣装受力连接及多角色区分度（[角色设计](skills/gpt-image-portrait-director/references/game-character-design.md)）。
-- **结构化视觉资产索引与复用**：内置可检索的[视觉资产索引](skills/gpt-image-portrait-director/references/visual-reference.md)，包含 22 张授权明晰的随包原图（20 张作者原创生成图 + 2 张 Shisei CC0 姿势线稿）以及 20 余份独立文字视觉分析卡，明确记录原始提示词、成片偏差与复用边界。
+- **结构化视觉资产索引与复用**：内置可检索的[视觉资产索引](skills/gpt-image-portrait-director/references/visual-reference.md)，包含 30 张授权明晰的随包原图（28 张作者原创生成图 + 2 张 Shisei CC0 姿势线稿）以及 25 余份独立文字视觉分析卡，明确记录原始提示词、成片偏差与复用边界。
 - **多图职责分工与参考图编辑**：逐图明确底图锁定位、换角/换装职责、局部修改边界与跨宿主读图降级策略（[参考图与编辑](skills/gpt-image-portrait-director/references/reference-edit.md)）。
 - **基于实片的成片诊断与修正**：对照实际成片核查面部漂移、手部与关节解剖、服装接缝、光影一致性和编辑溢出，优先执行单变量定点修复（[成片诊断](skills/gpt-image-portrait-director/references/portrait-quality.md)）。
 - **公开基线与个人偏好解耦**：公开版默认采用中立通用的 [`preferences.md`](skills/gpt-image-portrait-director/references/preferences.md)，并提供 [`preferences.example.md`](skills/gpt-image-portrait-director/references/preferences.example.md) 方便沉淀个人长期审美偏好。
@@ -75,7 +92,7 @@ gpt-image-portrait-suite/
     │   ├── game-character-design.md         # 原创二次元/游戏角色设计
     │   ├── reference-edit.md                # 参考图职责、换角、换装、局部改图与拆图
     │   ├── portrait-quality.md              # 成片质量诊断与漂移修复
-    │   ├── styles.md                        # 二次元/国风/Cosplay/写真/超写实/电影级六路线
+    │   ├── styles.md / flat-color.md        # 六路线指南 + 平涂与赛璐珞专题
     │   ├── pose-design.md / outfit-design.md / face-baselines.md / bold-direction.md
     │   ├── preferences.md                   # 公开版中立偏好起点（可直接编辑自定义）
     │   ├── preferences.example.md           # 个性化偏好配置示例
@@ -85,7 +102,7 @@ gpt-image-portrait-suite/
     │   └── reference-cards/                 # 原创艺术指导大片卡与独立文字视觉分析卡
     └── assets/
         ├── cases/                           # 9 张作者原创实测案例图
-        ├── references/                      # 11 张原创艺术指导大片 + 2 张 CC0 姿势线稿
+        ├── references/                      # 19 张原创艺术指导与氛围厚涂图 + 2 张 CC0 姿势线稿
         └── licenses/                        # 上游 MIT 与 CC0 许可正文
 ```
 
@@ -97,7 +114,7 @@ gpt-image-portrait-suite/
 
 ### 1. ChatGPT 插件（推荐，支持端到端原生生图与编辑）
 
-- **上传 `.zip` 插件包**：前往 [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) 下载 `gpt-image-portrait-suite-v1.0.2.zip`，在 ChatGPT 插件管理中通过 **Upload plugin** 上传安装。
+- **上传 `.zip` 插件包**：前往 [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) 下载 `gpt-image-portrait-suite-v1.1.0.zip`，在 ChatGPT 插件管理中通过 **Upload plugin** 上传安装。
 - **从 GitHub 导入市场**（Team / Enterprise 后台）：在 **Admin → Plugins → Import marketplace** 中绑定 `https://github.com/ttttsdaf/gpt-image-portrait-suite`。
 
 ### 2. OpenAI Codex（CLI / Desktop / IDE）
@@ -106,7 +123,7 @@ gpt-image-portrait-suite/
 codex plugin marketplace add ttttsdaf/gpt-image-portrait-suite
 ```
 
-也可从 Releases 下载 `gpt-image-portrait-suite-v1.0.2.tar.gz`，或直接将 `skills/gpt-image-portrait-director` 复制到 `.agents/skills/`。
+也可从 Releases 下载 `gpt-image-portrait-suite-v1.1.0.tar.gz`，或直接将 `skills/gpt-image-portrait-director` 复制到 `.agents/skills/`。
 
 ### 3. Claude Code
 
@@ -156,4 +173,4 @@ npx skills add ttttsdaf/gpt-image-portrait-suite --skill gpt-image-portrait-dire
 ## 许可协议与资产治理
 
 - **Skill、文档与维护脚本**：采用 [MIT License](LICENSE)（`Copyright (c) 2026 ttttsdaf`）。
-- **图片资产与上游归因**：逐项记录于 [`ASSETS_LICENSE.md`](ASSETS_LICENSE.md)。原私有迭代版（`v2.0.28`）中无法确认再分发授权的第三方图片已在公开发布前全部移除，仅保留其独立文字视觉分析卡以延续创作知识价值。
+- **图片资产与上游归因**：逐项记录于 [`ASSETS_LICENSE.md`](ASSETS_LICENSE.md)。原私有迭代版（`v2.0.28`–`v2.0.39`）中无法确认再分发授权或无原提示词的外部参考图已在公开发布前排除，仅保留其独立文字视觉分析卡以延续创作知识价值。

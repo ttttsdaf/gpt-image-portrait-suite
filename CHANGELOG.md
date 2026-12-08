@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.1.0 (2026-12-08)
+
+- **Added 8 author-generated Painterly Atmosphere & Poetic Illustration references** (all with complete original prompts), expanding verified bundled visual assets from 22 to **30 images**:
+  - *Clouds Over Her Shoulder* (`clouds-over-her-shoulder.webp` + card)
+  - *Summer Wind Through the Old Station* (`summer-wind-old-station.webp` + card)
+  - *Spring at the Foot of Snow Mountains* (`spring-at-the-foot-of-snow-mountains.webp` + card)
+  - *Painterly Atmosphere — Three Studies* (`spring-studio`, `blue-sea`, `last-tram` + card)
+  - *Moonlight Sleeps Among Flowers* (`moonlight-sleeps-among-flowers.webp` + card with hand-anatomy revision)
+  - *Jade Lotus Courtyard* (`jade-lotus-courtyard.webp` + card with brushwork & anatomy critique)
+- **Added new flat/cel-coloring craft guide** (`references/flat-color.md`) linked from `styles.md` and `visual-reference.md`.
+- **Added 3 text-only visual analysis cards** (`prism-space-quartet.md`, `painterly-atmosphere-quartet.md`, `anime-fantasy-eight-themes.md`) without bundling unverified/promptless third-party images, following `ASSETS_LICENSE.md`.
+- Expanded bilingual `README.md` / `README.zh-CN.md` galleries with the new Painterly Atmosphere series and updated `ASSETS_LICENSE.md` and release archives.
+
 ## v1.0.2 (2026-12-07)
 
 - Added the complete original prompt to `references/reference-cards/prism-01-spatial-collage.md` (`PRISM / 01`) and updated index/README badges accordingly.
