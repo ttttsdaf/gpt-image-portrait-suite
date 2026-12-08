@@ -2,7 +2,7 @@
 
 按本轮所缺的特征搜索组合，例如「写实 + 手撑 + 灰棚」「羽翼 + 低机位」「宽幅 + 角色替换」或「束腰 + 裙片连接」。先选与本轮参考职责匹配的记录，匹配相近时优先带随包原图且已验收的成片。详情里的图像链接指向随包文件，原始提示词或编辑指令按记录保存。标注「仅文字视觉卡」的条目因来源或再分发授权未确认而未随公开包分发原图，保留其结构化视觉关系拆解供构思、写词和复用边界参考。服装、身材、姿势、机位、表情、光线和材质可以来自不同条目。有明确身份连续性时才沿用角色锚点。
 
-## 一、随包原图资产（自有生成 / CC0，共 30 张）
+## 一、随包原图资产（自有生成 / CC0，共 39 张）
 
 | ID 与记录 | 图像状态 | 可检索的画面特征 |
 |---|---|---|
@@ -32,6 +32,13 @@
 | [氛围厚涂 · 三张实作（白色画室 / 蓝色海风 / 雨夜电车）](reference-cards/painterly-atmosphere-three-studies.md) | 随包原图（自有生成，含完整提示词，3 张） | 高明度白色画室牵白纱与同向风势；群青海风与防波堤朱红外套；低照度雨夜末班电车空车厢纵深与窗外灯斑 |
 | [月光在花间沉睡 · moonlight-sleeps-among-flowers](reference-cards/moonlight-sleeps-among-flowers.md) | 随包原图（自有生成，含原提示词与多手修订） | 16:9 近距离斜俯视侧卧、白花遮挡、银蓝淡紫刮刀厚涂、发丝与花瓣相融、含局部手部修正提示 |
 | [翡翠色的梦境正在生长 · jade-lotus-courtyard](reference-cards/jade-lotus-courtyard.md) | 随包原图（自有生成，含完整提示词与问题记录） | 16:9 高明度翡翠绿与珍珠白、右侧石阶坐姿触白花、叠层荷叶与水面倒影、刮刀厚涂、附指尖与笔触密度复盘 |
+| [深海遗失的星空 · deep-sea-lost-starlight](reference-cards/deep-sea-lost-starlight.md) | 随包原图（自有生成，第一梯队，含完整提示词） | 深海发光水母光源、透明薄膜与生物荧光共构、深靛蓝暗底衬荧光青与玫瑰紫、人物与环境共构、二次元厚涂 |
+| [午夜盛开的异色梦境 · midnight-blooming-neon-orchid](reference-cards/midnight-blooming-neon-orchid.md) | 随包原图（自有生成，第一梯队，含完整提示词） | 午夜紫墨绿暗底承托荧光洋红与翠绿撞色、浅银短卷发与绿色猫眼、兰花构衣与光源、飞蛾互动、螺旋包围构图 |
+| [她在墨色中豢养太阳 · ink-goldfish-abstract-fluid](reference-cards/ink-goldfish-abstract-fluid.md) | 随包原图（自有生成，第一梯队，含完整提示词） | 暖白留白、流体水墨墨浪与金色游鱼 S 形动线、抽象环境图形直接构图、衣裙与墨浪相融、克制金黑配色 |
+| [她听见了光的颜色 · iridescent-dragonfly-optical-space](reference-cards/iridescent-dragonfly-optical-space.md) | 随包原图（自有生成，含完整提示词与手部警示） | 巨大透明蜻蜓翼膜前景、深孔雀绿托底、虹彩干涉光学材质、夸张近远空间透视、光斑落入皮肤、附手指僵硬复盘 |
+| [自然幻想迭代三图 · 黎明 / 雨后 / 暮色](reference-cards/natural-fantasy-triptych.md) | 随包原图（自有生成，含完整提示词，3 张） | 独立角色脸模差异化：《云雀衔来黎明》晨空飞鸟、《雨停在她的眼睛里》绘画质感基准、《她偷走了黄昏的颜色》裙摆与晚霞融合 |
+| [风从浅海寄来一封信 · natural-fantasy-series](reference-cards/natural-fantasy-series.md) | 随包原图（自有生成，含完整提示词） | 盛夏浅海水光、高明度空气感、自然笑容与简单姿态、水面焦散与人物环境融合、附减饰优化方向 |
+| [《溺于极光的造梦者》· 负面参考](reference-cards/anime-fantasy-negative-aurora-dreamer.md) | 随包原图（负面诊断参考，含原词与纠偏词） | 商业 CG 感、过度写实与均匀虹彩高光的反面案例，用于纠偏缺乏大色块、留白与笔触主次的漂移 |
 | [std-P001](sources.md#可随包使用的姿势参考) | 随包原图（Shisei CC0，正面及斜视图 2 张） | 人台线稿，地面坐姿，手支撑，屈膝交叠，双视角比较 |
 
 ## 二、独立文字视觉分析卡与实测文字记录（不含第三方原图）
@@ -61,6 +68,7 @@
 | [虹彩棱镜组图 · prism-space-quartet](reference-cards/prism-space-quartet.md) | 仅文字视觉卡（4 组构图拆解） | 未来时尚封面分工、黑白折片锐利先锋、水线异质空间拼贴与共享折面构图拆解 |
 | [氛围厚涂四图 · painterly-atmosphere-quartet](reference-cards/painterly-atmosphere-quartet.md) | 仅文字视觉卡（4 组厚涂构图拆解） | 金色向日葵逆光、窗前樱花背影、雾湖孤影与暗绿回眸的大色块与局部细节聚焦分析 |
 | [日系幻想插画 · 八种主题化人物画面](reference-cards/anime-fantasy-eight-themes.md) | 仅文字视觉卡（8 组主题拆解） | 灰白天光、虹彩晶体、猩红仪式、荧光蝶瓶、深蓝星尘、靛蓝紫藤、彩窗圣堂与金色花羽的同源主题语法 |
+| [日系生活叙事与电影光影 · 八图长期参考基线](reference-cards/anime-life-cinematic-eight.md) | 仅文字视觉卡（8 组基线拆解） | 精致日系人物 + 自由手绘厚涂 + 电影感自然光影 + 温柔生活叙事；区分人物角色型（A1–A4）与环境叙事型（B1–B4） |
 | [平涂与赛璐珞 · 上色和构成](flat-color.md) | 原创文字指南与提示词 | 纯平涂、硬边分色、限色与图形化构成、遮挡建立纵深、通用平涂提示词与《失序的色彩裁缝》 |
 | [戏台侧幕](cases/guofeng-theatre.md) · [月面观测员](cases/cosplay-observatory.md) · [雨后窗边](cases/realism-window.md) · [舞台机械师](cases/anime-stage-machinist.md) · [夜窗灰紫裙](cases/apartment-night-glamour.md) · [局部换翻领](cases/black-tights-lapel-edit.md) | 项目试跑文字记录 | 国风戏装、Cosplay 道具结构、自然窗光超写实、二次元舞台机械、夜景写真与局部改色实测记录 |
 | [便利店造型](face-baselines.md#简洁面容路线咖啡馆参考案例) | 历史文字观察 | 五官细节、露齿笑与碎发的可核对假设 |

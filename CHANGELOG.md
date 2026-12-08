@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.2.0 (2026-12-08)
+
+- **Added 9 author-generated Thematic Spectacle, Natural Fantasy & Diagnostic references** (all with complete original prompts), expanding verified bundled visual assets from 30 to **39 images**:
+  - *Deep Sea Lost Starlight* (`deep-sea-lost-starlight.webp` + card)
+  - *Midnight Blooming Neon Orchid* (`midnight-blooming-neon-orchid.webp` + card)
+  - *Raising the Sun in Ink* (`ink-goldfish-abstract-fluid.webp` + card)
+  - *She Heard the Color of Light* (`iridescent-dragonfly-optical-space.webp` + card with hand-anatomy note)
+  - *Natural Fantasy Triptych* (`cloud-lark-dawn`, `rain-in-her-eyes`, `dusk-thief` + card)
+  - *Natural Fantasy — Summer Sea Letter* (`natural-fantasy-summer-sea-letter.webp` + card)
+  - *Aurora Dreamer (Negative Diagnostic Reference)* (`anime-fantasy-negative-aurora-dreamer.webp` + card with original & revised prompts)
+- **Added 1 text-only long-term style baseline card** (`anime-life-cinematic-eight.md`) without bundling unverified third-party images, following `ASSETS_LICENSE.md`.
+- **Expanded progressive routing** in `references/styles.md`, `references/visual-reference.md`, `references/sources.md`, and `anime-fantasy-eight-themes.md`.
+- Expanded bilingual `README.md` / `README.zh-CN.md` galleries, updated `ASSETS_LICENSE.md`, `COMPATIBILITY.md`, and rebuilt clean `v1.2.0` release archives.
+
 ## v1.1.0 (2026-12-08)
 
 - **Added 8 author-generated Painterly Atmosphere & Poetic Illustration references** (all with complete original prompts), expanding verified bundled visual assets from 22 to **30 images**:

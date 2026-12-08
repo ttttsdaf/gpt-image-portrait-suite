@@ -20,6 +20,8 @@
 - 游艇度假截图适合借拍摄者位置、取景边界、遮阳动作及水面反光。截图显示 Levi | AI Muses，原帖待核实。面容记忆点来自自然比例和轻微不对称。
 - 咖啡馆群聊截图适合借低机位、桌椅空间与随身道具。成片带 Grok 标识，作者和参数未独立核实。用户再次指认或提供具体图时以实际图内可见特征为准。
 - 2026-12-08 收录的 8 组日系幻想主题画面分析，按天光近景、虹彩晶体、猩红符号、荧光蝶瓶、深蓝星尘、紫藤和风、彩窗哥特与金色花羽展开。来源原图未核实再分发许可，本公开仓库不随包分发原图，仅保留纯文本视觉关系拆解；详见[日系幻想插画 · 八种主题化人物画面](reference-cards/anime-fantasy-eight-themes.md)。
+- 2026-12-08 收录的 8 组日系生活叙事与电影光影分析，概括为“精致日系人物 + 自由手绘厚涂 + 电影感自然光影 + 温柔生活叙事”，区分人物角色型与环境叙事型。来源原图未核实原作者与再分发许可，本公开仓库不随包分发原图，仅保留纯文本视觉关系拆解；详见[日系生活叙事与电影光影](reference-cards/anime-life-cinematic-eight.md)。
+- 同日收录的作者原创实作成片（均随包附带原图与完整原始提示词）：[深海遗失的星空](reference-cards/deep-sea-lost-starlight.md)、[午夜盛开的异色梦境](reference-cards/midnight-blooming-neon-orchid.md)、[她在墨色中豢养太阳](reference-cards/ink-goldfish-abstract-fluid.md)、[她听见了光的颜色](reference-cards/iridescent-dragonfly-optical-space.md)、[自然幻想迭代三图](reference-cards/natural-fantasy-triptych.md)、[风从浅海寄来一封信](reference-cards/natural-fantasy-series.md)及负面诊断参考[《溺于极光的造梦者》](reference-cards/anime-fantasy-negative-aurora-dreamer.md)。
 
 ## 补充图库
 

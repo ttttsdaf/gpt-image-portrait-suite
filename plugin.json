@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "gpt-image-portrait-suite",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Portrait visual director for GPT Image: photorealistic portraits, editorial fashion, original anime/game characters, reference-driven editing, and output critique.",
   "author": {
     "name": "ttttsdaf"

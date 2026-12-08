@@ -61,6 +61,23 @@
 | ![蓝色海风](skills/gpt-image-portrait-director/assets/references/painterly-atmosphere-three-studies-blue-sea.webp) | ![雨夜电车](skills/gpt-image-portrait-director/assets/references/painterly-atmosphere-three-studies-last-tram.webp) |
 | 大面积群青厚涂海面与朱红外套飘带横切，配合极窄暮霞留出情绪张力。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/painterly-atmosphere-three-studies.md#蓝色海风)） | 低照度墨绿与炭灰空车厢纵深、雨窗散景灯斑与边缘消融的静谧氛围。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/painterly-atmosphere-three-studies.md#雨夜电车)） |
 
+### 主题奇观与自然幻想插画系列
+
+| 深海遗失的星空 | 午夜盛开的异色梦境 |
+| :---: | :---: |
+| ![深海遗失的星空](skills/gpt-image-portrait-director/assets/references/deep-sea-lost-starlight.webp) | ![午夜盛开的异色梦境](skills/gpt-image-portrait-director/assets/references/midnight-blooming-neon-orchid.webp) |
+| 水母同时作为环境光源、透明薄膜材质与服装结构，深靛蓝暗底衬托局部生物荧光。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/deep-sea-lost-starlight.md)） | 午夜紫与深墨绿承托荧光洋红与翠绿撞色，独立角色脸模配合兰花飞蛾的螺旋包围构图。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/midnight-blooming-neon-orchid.md)） |
+
+| 她在墨色中豢养太阳 | 她听见了光的颜色 |
+| :---: | :---: |
+| ![她在墨色中豢养太阳](skills/gpt-image-portrait-director/assets/references/ink-goldfish-abstract-fluid.webp) | ![她听见了光的颜色](skills/gpt-image-portrait-director/assets/references/iridescent-dragonfly-optical-space.webp) |
+| 流体水墨与金色游鱼直接构成抽象环境图形，暖白大留白、S 形动线与克制金黑配色。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/ink-goldfish-abstract-fluid.md)） | 巨大透明蜻蜓翼膜前景重写空间透视，深孔雀绿托底，翼膜衣裙水幕共享虹彩光学规律。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/iridescent-dragonfly-optical-space.md)） |
+
+| 雨停在她的眼睛里 | 她偷走了黄昏的颜色 |
+| :---: | :---: |
+| ![雨停在她的眼睛里](skills/gpt-image-portrait-director/assets/references/natural-fantasy-triptych-rain-in-her-eyes.webp) | ![她偷走了黄昏的颜色](skills/gpt-image-portrait-director/assets/references/natural-fantasy-triptych-dusk-thief.webp) |
+| 自然幻想组绘画质感基准：清冷东方脸型、雨后伞面与山茶自然框景及克制的厚涂笔触。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/natural-fantasy-triptych.md)） | 雀斑俏皮角色与弯月暮霞共构，飘动裙摆直接融入晚霞色彩与笔触层次。（[详情与原词](skills/gpt-image-portrait-director/references/reference-cards/natural-fantasy-triptych.md)） |
+
 ---
 
 ## 与普通提示词集合的核心区别
@@ -68,7 +85,7 @@
 - **视觉导演级创作判断**：从画面用途、视觉焦点、镜头几何、重心支点与合理光源出发，而非堆砌空洞的画质形容词。
 - **摄影、姿态、光影与服装结构专题**：拆分为[摄影导演](skills/gpt-image-portrait-director/references/direction.md)、[姿势设计](skills/gpt-image-portrait-director/references/pose-design.md)、[服装结构](skills/gpt-image-portrait-director/references/outfit-design.md)、[脸部审美基线](skills/gpt-image-portrait-director/references/face-baselines.md)与[六种成片路线](skills/gpt-image-portrait-director/references/styles.md)，按需调用。
 - **原创二次元与游戏角色设计**：围绕职业与世界观建立剪影识别点、道具与动作动机、内外层衣装受力连接及多角色区分度（[角色设计](skills/gpt-image-portrait-director/references/game-character-design.md)）。
-- **结构化视觉资产索引与复用**：内置可检索的[视觉资产索引](skills/gpt-image-portrait-director/references/visual-reference.md)，包含 30 张授权明晰的随包原图（28 张作者原创生成图 + 2 张 Shisei CC0 姿势线稿）以及 25 余份独立文字视觉分析卡，明确记录原始提示词、成片偏差与复用边界。
+- **结构化视觉资产索引与复用**：内置可检索的[视觉资产索引](skills/gpt-image-portrait-director/references/visual-reference.md)，包含 39 张授权明晰的随包原图（37 张作者原创生成图 + 2 张 Shisei CC0 姿势线稿）以及 26 余份独立文字视觉分析卡，明确记录原始提示词、成片偏差与复用边界。
 - **多图职责分工与参考图编辑**：逐图明确底图锁定位、换角/换装职责、局部修改边界与跨宿主读图降级策略（[参考图与编辑](skills/gpt-image-portrait-director/references/reference-edit.md)）。
 - **基于实片的成片诊断与修正**：对照实际成片核查面部漂移、手部与关节解剖、服装接缝、光影一致性和编辑溢出，优先执行单变量定点修复（[成片诊断](skills/gpt-image-portrait-director/references/portrait-quality.md)）。
 - **公开基线与个人偏好解耦**：公开版默认采用中立通用的 [`preferences.md`](skills/gpt-image-portrait-director/references/preferences.md)，并提供 [`preferences.example.md`](skills/gpt-image-portrait-director/references/preferences.example.md) 方便沉淀个人长期审美偏好。
@@ -102,7 +119,7 @@ gpt-image-portrait-suite/
     │   └── reference-cards/                 # 原创艺术指导大片卡与独立文字视觉分析卡
     └── assets/
         ├── cases/                           # 9 张作者原创实测案例图
-        ├── references/                      # 19 张原创艺术指导与氛围厚涂图 + 2 张 CC0 姿势线稿
+        ├── references/                      # 28 张原创艺术指导、厚涂与幻想图 + 2 张 CC0 姿势线稿
         └── licenses/                        # 上游 MIT 与 CC0 许可正文
 ```
 
@@ -114,7 +131,7 @@ gpt-image-portrait-suite/
 
 ### 1. ChatGPT 插件（推荐，支持端到端原生生图与编辑）
 
-- **上传 `.zip` 插件包**：前往 [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) 下载 `gpt-image-portrait-suite-v1.1.0.zip`，在 ChatGPT 插件管理中通过 **Upload plugin** 上传安装。
+- **上传 `.zip` 插件包**：前往 [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) 下载 `gpt-image-portrait-suite-v1.2.0.zip`，在 ChatGPT 插件管理中通过 **Upload plugin** 上传安装。
 - **从 GitHub 导入市场**（Team / Enterprise 后台）：在 **Admin → Plugins → Import marketplace** 中绑定 `https://github.com/ttttsdaf/gpt-image-portrait-suite`。
 
 ### 2. OpenAI Codex（CLI / Desktop / IDE）
@@ -123,7 +140,7 @@ gpt-image-portrait-suite/
 codex plugin marketplace add ttttsdaf/gpt-image-portrait-suite
 ```
 
-也可从 Releases 下载 `gpt-image-portrait-suite-v1.1.0.tar.gz`，或直接将 `skills/gpt-image-portrait-director` 复制到 `.agents/skills/`。
+也可从 Releases 下载 `gpt-image-portrait-suite-v1.2.0.tar.gz`，或直接将 `skills/gpt-image-portrait-director` 复制到 `.agents/skills/`。
 
 ### 3. Claude Code
 
@@ -173,4 +190,4 @@ npx skills add ttttsdaf/gpt-image-portrait-suite --skill gpt-image-portrait-dire
 ## 许可协议与资产治理
 
 - **Skill、文档与维护脚本**：采用 [MIT License](LICENSE)（`Copyright (c) 2026 ttttsdaf`）。
-- **图片资产与上游归因**：逐项记录于 [`ASSETS_LICENSE.md`](ASSETS_LICENSE.md)。原私有迭代版（`v2.0.28`–`v2.0.39`）中无法确认再分发授权或无原提示词的外部参考图已在公开发布前排除，仅保留其独立文字视觉分析卡以延续创作知识价值。
+- **图片资产与上游归因**：逐项记录于 [`ASSETS_LICENSE.md`](ASSETS_LICENSE.md)。原私有迭代版（`v2.0.28`–`v2.0.47`）中无法确认再分发授权或无原提示词的外部参考图已在公开发布前排除，仅保留其独立文字视觉分析卡以延续创作知识价值。

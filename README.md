@@ -61,6 +61,23 @@ All images below are author-generated works bundled in this repository (see [`AS
 | ![Dusk Sea Breeze](skills/gpt-image-portrait-director/assets/references/painterly-atmosphere-three-studies-blue-sea.webp) | ![Rainy Night Last Tram](skills/gpt-image-portrait-director/assets/references/painterly-atmosphere-three-studies-last-tram.webp) |
 | Deep ultramarine sea planes sliced by a vermilion jacket and ribbon against a narrow dusk horizon. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/painterly-atmosphere-three-studies.md#蓝色海风)) | Low-key teal-and-charcoal interior depth, rain-streaked bokeh windows & quiet late-night intimacy. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/painterly-atmosphere-three-studies.md#雨夜电车)) |
 
+### Thematic Spectacle & Natural Fantasy Illustration Series
+
+| Deep Sea Lost Starlight | Midnight Blooming Neon Orchid |
+| :---: | :---: |
+| ![Deep Sea Lost Starlight](skills/gpt-image-portrait-director/assets/references/deep-sea-lost-starlight.webp) | ![Midnight Blooming Neon Orchid](skills/gpt-image-portrait-director/assets/references/midnight-blooming-neon-orchid.webp) |
+| Bioluminescent jellyfish acting as both environment light source and garment structure against deep indigo. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/deep-sea-lost-starlight.md)) | Dark midnight plum grounding neon magenta and emerald orchid-moth lighting with distinct character expression. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/midnight-blooming-neon-orchid.md)) |
+
+| Raising the Sun in Ink | She Heard the Color of Light |
+| :---: | :---: |
+| ![Raising the Sun in Ink](skills/gpt-image-portrait-director/assets/references/ink-goldfish-abstract-fluid.webp) | ![She Heard the Color of Light](skills/gpt-image-portrait-director/assets/references/iridescent-dragonfly-optical-space.webp) |
+| Abstract fluid ink wave and golden fish S-curve composing the environment directly with warm negative space. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/ink-goldfish-abstract-fluid.md)) | Monumental translucent dragonfly wing foreground, deep peacock-teal ground & shared iridescent optical language. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/iridescent-dragonfly-optical-space.md)) |
+
+| Rain Stopped in Her Eyes | She Stole the Colors of Dusk |
+| :---: | :---: |
+| ![Rain Stopped in Her Eyes](skills/gpt-image-portrait-director/assets/references/natural-fantasy-triptych-rain-in-her-eyes.webp) | ![She Stole the Colors of Dusk](skills/gpt-image-portrait-director/assets/references/natural-fantasy-triptych-dusk-thief.webp) |
+| After-rain garden brushwork benchmark with cool Eastern character styling, umbrella framing & painterly restraint. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/natural-fantasy-triptych.md)) | Playful freckled character merging flowing skirt edges directly into crescent twilight clouds and warm-cool dusk hues. ([Card & Prompt](skills/gpt-image-portrait-director/references/reference-cards/natural-fantasy-triptych.md)) |
+
 ---
 
 ## What Makes This Different From a Prompt List
@@ -68,7 +85,7 @@ All images below are author-generated works bundled in this repository (see [`AS
 - **Director-level visual judgment**: Starts from purpose, visual focal point, camera geometry, weight/contact physics, and motivated light sources rather than stacking buzzwords.
 - **Photography, pose, lighting & garment craft**: Separate domain modules for [cinematography & direction](skills/gpt-image-portrait-director/references/direction.md), [pose mechanics](skills/gpt-image-portrait-director/references/pose-design.md), [garment construction](skills/gpt-image-portrait-director/references/outfit-design.md), [facial baselines](skills/gpt-image-portrait-director/references/face-baselines.md), and [six rendering routes](skills/gpt-image-portrait-director/references/styles.md).
 - **Original anime & game character design**: Builds silhouette clarity, occupation-driven props, articulated armor/fabric joins, and multi-character differentiation ([Character Design](skills/gpt-image-portrait-director/references/game-character-design.md)).
-- **Indexed visual asset & case library**: Searchable [Visual Asset Index](skills/gpt-image-portrait-director/references/visual-reference.md) with 30 verified bundled images (28 author-generated works + 2 CC0 pose references) plus 25+ structured text-only visual analysis cards—recording prompts, actual output observations, flaws, and reuse boundaries.
+- **Indexed visual asset & case library**: Searchable [Visual Asset Index](skills/gpt-image-portrait-director/references/visual-reference.md) with 39 verified bundled images (37 author-generated works + 2 CC0 pose references) plus 26+ structured text-only visual analysis cards—recording prompts, actual output observations, flaws, and reuse boundaries.
 - **Role-based reference editing**: Explicitly assigns what each input image controls (base lock, pose, outfit, lighting, local region edit) and handles cross-host image reading fallbacks ([Reference & Editing](skills/gpt-image-portrait-director/references/reference-edit.md)).
 - **Output critique & targeted repair**: Inspects actual generated images for facial drift, joint/hand anatomy, fabric seams, lighting mismatch, and edit bleed before recommending single-variable fixes ([Quality Diagnosis](skills/gpt-image-portrait-director/references/portrait-quality.md)).
 - **Cleanly separated personal preferences**: Ships with a neutral public baseline in [`preferences.md`](skills/gpt-image-portrait-director/references/preferences.md) and a customization template in [`preferences.example.md`](skills/gpt-image-portrait-director/references/preferences.example.md).
@@ -102,7 +119,7 @@ gpt-image-portrait-suite/
     │   └── reference-cards/                 # Art-direction cards & text-only analyses
     └── assets/
         ├── cases/                           # 9 author-generated case outputs
-        ├── references/                      # 19 editorial & painterly works + 2 CC0 pose refs
+        ├── references/                      # 28 editorial, painterly & fantasy works + 2 CC0 pose refs
         └── licenses/                        # Upstream MIT & CC0 license texts
 ```
 
@@ -114,7 +131,7 @@ Choose the method that matches your host:
 
 ### 1. ChatGPT Plugin (Recommended for End-to-End Image Generation)
 
-- **Upload `.zip` release package**: Download `gpt-image-portrait-suite-v1.1.0.zip` from [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) and upload it in ChatGPT Plugin Management (**Upload plugin**).
+- **Upload `.zip` release package**: Download `gpt-image-portrait-suite-v1.2.0.zip` from [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) and upload it in ChatGPT Plugin Management (**Upload plugin**).
 - **Import from GitHub Marketplace** (Team / Enterprise): Add `https://github.com/ttttsdaf/gpt-image-portrait-suite` via **Admin → Plugins → Import marketplace**.
 
 ### 2. OpenAI Codex (CLI / Desktop / IDE)
@@ -123,7 +140,7 @@ Choose the method that matches your host:
 codex plugin marketplace add ttttsdaf/gpt-image-portrait-suite
 ```
 
-Or download `gpt-image-portrait-suite-v1.1.0.tar.gz` from Releases, or copy `skills/gpt-image-portrait-director` into `.agents/skills/`.
+Or download `gpt-image-portrait-suite-v1.2.0.tar.gz` from Releases, or copy `skills/gpt-image-portrait-director` into `.agents/skills/`.
 
 ### 3. Claude Code
 
@@ -173,4 +190,4 @@ To tailor default framing, lighting mood, preferred reference cases, or recurrin
 ## License & Asset Governance
 
 - **Skill, documentation & scripts**: [MIT License](LICENSE) (`Copyright (c) 2026 ttttsdaf`).
-- **Visual assets & upstream attributions**: Documented item-by-item in [`ASSETS_LICENSE.md`](ASSETS_LICENSE.md). Unverified third-party images from the private development baseline (`v2.0.28`–`v2.0.39`) were excluded before publication and retained only as independent text-only visual analysis cards.
+- **Visual assets & upstream attributions**: Documented item-by-item in [`ASSETS_LICENSE.md`](ASSETS_LICENSE.md). Unverified third-party images from the private development baseline (`v2.0.28`–`v2.0.47`) were excluded before publication and retained only as independent text-only visual analysis cards.
