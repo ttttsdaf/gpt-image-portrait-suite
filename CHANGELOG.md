@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.2.1 (2026-12-08)
+
+- **Governance, validation & deterministic release hardening** (creative core, preferences, and bundled 39-image gallery preserved unchanged):
+  - Upgraded `scripts/validate.py` with GitHub-compatible Markdown heading anchor verification, bare image path rejection, image header magic checks, `SKILL.md` version consistency, strict `ASSETS_LICENSE.md` 1:1 coverage, and explicit blocking of private-only files (`codex-native-image-bridge.md`, etc.) from public releases.
+  - Upgraded `scripts/build_release.py` for deterministic, byte-reproducible `.zip` and `.tar.gz` archives (normalized LF text endings, fixed timestamps/permissions/sorting, `SHA256SUMS.txt`, and `--check-reproducible` verification).
+  - Added GitHub Actions CI workflow (`.github/workflows/validate.yml`) running validation and reproducibility checks on push, PR, and release tags.
+  - Added scoped lookup discipline in `SKILL.md` to prevent broad recursive searches across plugin cache roots and linked `assets/licenses/shisei-cc0.txt` directly from `references/sources.md`.
+  - Documented canonical source separation and no-in-place-mutation policy in `CONTRIBUTING.md`.
+
 ## v1.2.0 (2026-12-08)
 
 - **Added 9 author-generated Thematic Spectacle, Natural Fantasy & Diagnostic references** (all with complete original prompts), expanding verified bundled visual assets from 30 to **39 images**:

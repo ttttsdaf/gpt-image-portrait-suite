@@ -1,0 +1,25 @@
+name: Validate & Reproducible Build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run zero-dependency validator
+        run: python scripts/validate.py --mode public
+
+      - name: Build and verify deterministic archives
+        run: python scripts/build_release.py --mode public --check-reproducible
