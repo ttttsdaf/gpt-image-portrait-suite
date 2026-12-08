@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.2 (2026-12-08)
+
+- **Intent-based reference timing & lightweight creative ideation principles** (zero new skills or files, single-call):
+  - Updated `SKILL.md` to route reference-case lookup by user creative intent: explicit case/style/editing/conventional portrait requests keep the existing lookup path, while novelty-seeking original concept requests establish the core visual concept first before selectively consulting 1–2 guides or local references for lighting, materials, and detail polish (preserving access to domain knowledge and `preferences.md`).
+  - Added 3 concise, non-formulaic creative ideation principles to `references/styles.md` (independent concept first, positive-only avoidance of obvious clichés, and single-frame readability / physical feasibility self-check).
+
 ## v1.2.1 (2026-12-08)
 
 - **Governance, validation & deterministic release hardening** (creative core, preferences, and bundled 39-image gallery preserved unchanged):
