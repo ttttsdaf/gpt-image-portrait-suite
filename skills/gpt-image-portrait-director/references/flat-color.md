@@ -21,6 +21,7 @@
 
 ## 通用平涂提示词
 
+```text
 高完成度原创日系平涂艺术插画，融合精致赛璐璐着色、当代图形插画、装饰性艺术与成熟的视觉传达设计。
 
 使用明确而完整的固有色色面、精确的硬边阴影、富有表现力的轮廓与具有节奏变化的精致线描。
@@ -36,6 +37,7 @@
 保留精致的人物五官、自然的人体结构与丰富的角色个性，避免过度简化为普通矢量图标、低幼卡通或模板化商业插画。
 
 Flat color illustration, refined cel shading, hard-edged shadows, shape language, expressive linework, sophisticated color blocking, decorative composition, figure-ground relationship, contemporary Japanese illustration.
+```
 
 ## 创意示例 · 失序的色彩裁缝
 
