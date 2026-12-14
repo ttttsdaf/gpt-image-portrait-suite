@@ -1,5 +1,28 @@
 # Changelog
 
+## v1.3.0 (2026-12-14)
+
+Major methodology sync curated from the private `v2.0.107`–`v2.0.121` iterations, generalized for public multi-host use while keeping personal preferences, unverified third-party images, and private tools strictly isolated:
+
+- **New problem-first Visual Mechanisms Index (`references/visual-mechanisms.md`)**:
+  - Organizes 24 cross-theme artistic mechanisms across four dimensions (*Lighting/Edges/Color*, *Media/Touch/Brushwork*, *Materials/Layout/Presence*, and *Scale/Action/Narrative*), mapped 100% to verified public-library cases and text-only cards with zero broken links.
+  - Integrated into `SKILL.md` and `references/visual-reference.md` so novelty-seeking requests can look up specific visual techniques by problem without locking into a single historical template.
+- **Upgraded core directing, prompt delivery & context discipline (`SKILL.md`)**:
+  - Added generalized prompt-only handoff rules for workflows where prompts are copied to a separate image-generation UI without shared chat history (delivering self-contained prompts on *"change style"* / *"another one"*, without *"same as above"*, *"Image 1"*, or internal card IDs).
+  - Clarified follow-up continuation boundaries: *"another one"* / *"different vibe"* starts a fresh generation rather than silently chaining prior drafts as edit bases; preferring one option does not imply endorsing every element; pure commentary or questions do not trigger unsolicited regeneration.
+  - Added counterfactual art-direction judgment (*"what feeling or reading is lost if this piece changes?"*) and object/distance re-staging when adapting references.
+  - Strengthened post-generation verification to prevent chaining unverified drafts into subsequent edits.
+- **Anti-formulaic ideation & generalized craft refinements (`references/styles.md`, `references/game-character-design.md`)**:
+  - Added anti-repetition diagnosis in `styles.md` (*"avoid the same flavor"*): diagnose whether repetition comes from scene/pose vs. rendering medium before switching action, scale, brushwork, or lighting.
+  - Distilled proven general craft principles into existing sections (environmental storytelling contact/traces, breathing highlights in dark-ground neon palettes, reigning in distracting specular scatter over faces, and same-world multi-character vs. same-character continuity in `game-character-design.md`).
+- **Cross-theme transfer, evidence-grounded breakdown & ambiguity diagnosis (`references/reference-edit.md`, `references/portrait-quality.md`)**:
+  - Added a dedicated *"Transferring Techniques Across Subjects or Media"* section in `reference-edit.md`.
+  - Upgraded *"Breakdown, Diagnosis & Archiving"* to start from user goals and verifiable visual cues (edge melt, brushwork tightening, color focus, action beat), separate full-frame vs. crop readings, and avoid unsupported claims about creator intent or fixed viewing order.
+  - Added multi-reading action/mood ambiguity checks and explicit base-image selection rules in `portrait-quality.md`.
+- **Neutral public preference baseline & index clarity (`references/preferences.md`, `references/preferences.example.md`, `references/visual-reference.md`)**:
+  - Kept `preferences.md` neutral while explicitly affirming understated, everyday, back-view, and non-glamour directions as first-class valid choices; added a prompt-only workflow example to `preferences.example.md`.
+  - Clarified in `visual-reference.md` that recorded status labels (*recorded* / *test run*) do not automatically imply endorsement and that text cards transfer visual relations while visible images govern exact appearance.
+
 ## v1.2.2 (2026-12-08)
 
 - **Intent-based reference timing & lightweight creative ideation principles** (zero new skills or files, single-call):

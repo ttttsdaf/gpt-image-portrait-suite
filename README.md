@@ -85,9 +85,9 @@ All images below are author-generated works bundled in this repository (see [`AS
 - **Director-level visual judgment**: Starts from purpose, visual focal point, camera geometry, weight/contact physics, and motivated light sources rather than stacking buzzwords.
 - **Photography, pose, lighting & garment craft**: Separate domain modules for [cinematography & direction](skills/gpt-image-portrait-director/references/direction.md), [pose mechanics](skills/gpt-image-portrait-director/references/pose-design.md), [garment construction](skills/gpt-image-portrait-director/references/outfit-design.md), [facial baselines](skills/gpt-image-portrait-director/references/face-baselines.md), and [six rendering routes](skills/gpt-image-portrait-director/references/styles.md).
 - **Original anime & game character design**: Builds silhouette clarity, occupation-driven props, articulated armor/fabric joins, and multi-character differentiation ([Character Design](skills/gpt-image-portrait-director/references/game-character-design.md)).
-- **Indexed visual asset & case library**: Searchable [Visual Asset Index](skills/gpt-image-portrait-director/references/visual-reference.md) with 39 verified bundled images (37 author-generated works + 2 CC0 pose references) plus 26+ structured text-only visual analysis cards—recording prompts, actual output observations, flaws, and reuse boundaries.
-- **Role-based reference editing**: Explicitly assigns what each input image controls (base lock, pose, outfit, lighting, local region edit) and handles cross-host image reading fallbacks ([Reference & Editing](skills/gpt-image-portrait-director/references/reference-edit.md)).
-- **Output critique & targeted repair**: Inspects actual generated images for facial drift, joint/hand anatomy, fabric seams, lighting mismatch, and edit bleed before recommending single-variable fixes ([Quality Diagnosis](skills/gpt-image-portrait-director/references/portrait-quality.md)).
+- **Indexed visual asset & mechanism libraries**: Searchable [Visual Asset Index](skills/gpt-image-portrait-director/references/visual-reference.md) with 39 verified bundled images (37 author-generated works + 2 CC0 pose references) plus 26+ structured text-only visual analysis cards, paired with a problem-first [Visual Mechanisms Index](skills/gpt-image-portrait-director/references/visual-mechanisms.md) for cross-theme technique lookup without premature template lock-in.
+- **Role-based reference editing & cross-theme transfer**: Explicitly assigns what each input image controls (base lock, pose, outfit, lighting, local region edit), transfers visual mechanisms across subjects/media, provides evidence-grounded image breakdown, and handles cross-host image reading fallbacks ([Reference & Editing](skills/gpt-image-portrait-director/references/reference-edit.md)).
+- **Output critique & targeted repair**: Inspects actual generated images for facial drift, joint/hand anatomy, fabric seams, lighting mismatch, action/mood ambiguity, and edit bleed before recommending single-variable fixes without chaining drift across drafts ([Quality Diagnosis](skills/gpt-image-portrait-director/references/portrait-quality.md)).
 - **Cleanly separated personal preferences**: Ships with a neutral public baseline in [`preferences.md`](skills/gpt-image-portrait-director/references/preferences.md) and a customization template in [`preferences.example.md`](skills/gpt-image-portrait-director/references/preferences.example.md).
 
 ---
@@ -114,6 +114,7 @@ gpt-image-portrait-suite/
     │   ├── preferences.md                   # Neutral default (edit for personal taste)
     │   ├── preferences.example.md           # Personalization examples
     │   ├── visual-reference.md              # Master searchable asset & case index
+    │   ├── visual-mechanisms.md             # Problem-first cross-theme visual mechanisms index
     │   ├── sources.md                       # Upstream attributions & study links
     │   ├── cases/                           # Verified generation & edit case logs
     │   └── reference-cards/                 # Art-direction cards & text-only analyses
@@ -131,7 +132,7 @@ Choose the method that matches your host:
 
 ### 1. ChatGPT Plugin (Recommended for End-to-End Image Generation)
 
-- **Upload `.zip` release package**: Download `gpt-image-portrait-suite-v1.2.0.zip` from [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) and upload it in ChatGPT Plugin Management (**Upload plugin**).
+- **Upload `.zip` release package**: Download `gpt-image-portrait-suite-v1.3.0.zip` from [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) and upload it in ChatGPT Plugin Management (**Upload plugin**).
 - **Import from GitHub Marketplace** (Team / Enterprise): Add `https://github.com/ttttsdaf/gpt-image-portrait-suite` via **Admin → Plugins → Import marketplace**.
 
 ### 2. OpenAI Codex (CLI / Desktop / IDE)
@@ -140,7 +141,7 @@ Choose the method that matches your host:
 codex plugin marketplace add ttttsdaf/gpt-image-portrait-suite
 ```
 
-Or download `gpt-image-portrait-suite-v1.2.0.tar.gz` from Releases, or copy `skills/gpt-image-portrait-director` into `.agents/skills/`.
+Or download `gpt-image-portrait-suite-v1.3.0.tar.gz` from Releases, or copy `skills/gpt-image-portrait-director` into `.agents/skills/`.
 
 ### 3. Claude Code
 

@@ -85,9 +85,9 @@
 - **视觉导演级创作判断**：从画面用途、视觉焦点、镜头几何、重心支点与合理光源出发，而非堆砌空洞的画质形容词。
 - **摄影、姿态、光影与服装结构专题**：拆分为[摄影导演](skills/gpt-image-portrait-director/references/direction.md)、[姿势设计](skills/gpt-image-portrait-director/references/pose-design.md)、[服装结构](skills/gpt-image-portrait-director/references/outfit-design.md)、[脸部审美基线](skills/gpt-image-portrait-director/references/face-baselines.md)与[六种成片路线](skills/gpt-image-portrait-director/references/styles.md)，按需调用。
 - **原创二次元与游戏角色设计**：围绕职业与世界观建立剪影识别点、道具与动作动机、内外层衣装受力连接及多角色区分度（[角色设计](skills/gpt-image-portrait-director/references/game-character-design.md)）。
-- **结构化视觉资产索引与复用**：内置可检索的[视觉资产索引](skills/gpt-image-portrait-director/references/visual-reference.md)，包含 39 张授权明晰的随包原图（37 张作者原创生成图 + 2 张 Shisei CC0 姿势线稿）以及 26 余份独立文字视觉分析卡，明确记录原始提示词、成片偏差与复用边界。
-- **多图职责分工与参考图编辑**：逐图明确底图锁定位、换角/换装职责、局部修改边界与跨宿主读图降级策略（[参考图与编辑](skills/gpt-image-portrait-director/references/reference-edit.md)）。
-- **基于实片的成片诊断与修正**：对照实际成片核查面部漂移、手部与关节解剖、服装接缝、光影一致性和编辑溢出，优先执行单变量定点修复（[成片诊断](skills/gpt-image-portrait-director/references/portrait-quality.md)）。
+- **视觉资产索引与艺术表现机制索引双入口**：内置可检索的[视觉资产索引](skills/gpt-image-portrait-director/references/visual-reference.md)（39 张授权明晰的随包原图：37 张作者原创生成图 + 2 张 Shisei CC0 姿势线稿，以及 26 余份独立文字视觉分析卡），并配套按画面问题直达手法的[艺术表现机制索引](skills/gpt-image-portrait-director/references/visual-mechanisms.md)，方便跨题材借用光影、构图与媒介关系而不被单一模板锚定。
+- **多图职责分工、跨题迁移与证据型拆图**：逐图明确底图锁定位、换角/换装职责、局部修改边界与跨宿主读图降级策略；支持按手法跨题材/跨媒介迁移，并从可指认的视觉依据切入拆图（[参考图与编辑](skills/gpt-image-portrait-director/references/reference-edit.md)）。
+- **基于实片的成片诊断与防串稿修正**：对照实际成片核查面部漂移、手部与关节解剖、服装接缝、光影一致性、动作/情绪多义歧义与编辑溢出，优先执行单变量定点修复并避免把试稿串成下一次底图（[成片诊断](skills/gpt-image-portrait-director/references/portrait-quality.md)）。
 - **公开基线与个人偏好解耦**：公开版默认采用中立通用的 [`preferences.md`](skills/gpt-image-portrait-director/references/preferences.md)，并提供 [`preferences.example.md`](skills/gpt-image-portrait-director/references/preferences.example.md) 方便沉淀个人长期审美偏好。
 
 ---
@@ -114,6 +114,7 @@ gpt-image-portrait-suite/
     │   ├── preferences.md                   # 公开版中立偏好起点（可直接编辑自定义）
     │   ├── preferences.example.md           # 个性化偏好配置示例
     │   ├── visual-reference.md              # 统一视觉资产索引
+    │   ├── visual-mechanisms.md             # 按画面问题直达手法的艺术表现机制索引
     │   ├── sources.md                       # 上游归因、许可与专业资料入口
     │   ├── cases/                           # 实测生成与编辑案例详情
     │   └── reference-cards/                 # 原创艺术指导大片卡与独立文字视觉分析卡
@@ -131,7 +132,7 @@ gpt-image-portrait-suite/
 
 ### 1. ChatGPT 插件（推荐，支持端到端原生生图与编辑）
 
-- **上传 `.zip` 插件包**：前往 [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) 下载 `gpt-image-portrait-suite-v1.2.0.zip`，在 ChatGPT 插件管理中通过 **Upload plugin** 上传安装。
+- **上传 `.zip` 插件包**：前往 [GitHub Releases](https://github.com/ttttsdaf/gpt-image-portrait-suite/releases) 下载 `gpt-image-portrait-suite-v1.3.0.zip`，在 ChatGPT 插件管理中通过 **Upload plugin** 上传安装。
 - **从 GitHub 导入市场**（Team / Enterprise 后台）：在 **Admin → Plugins → Import marketplace** 中绑定 `https://github.com/ttttsdaf/gpt-image-portrait-suite`。
 
 ### 2. OpenAI Codex（CLI / Desktop / IDE）
@@ -140,7 +141,7 @@ gpt-image-portrait-suite/
 codex plugin marketplace add ttttsdaf/gpt-image-portrait-suite
 ```
 
-也可从 Releases 下载 `gpt-image-portrait-suite-v1.2.0.tar.gz`，或直接将 `skills/gpt-image-portrait-director` 复制到 `.agents/skills/`。
+也可从 Releases 下载 `gpt-image-portrait-suite-v1.3.0.tar.gz`，或直接将 `skills/gpt-image-portrait-director` 复制到 `.agents/skills/`。
 
 ### 3. Claude Code
 
